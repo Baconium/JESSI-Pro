@@ -1,0 +1,13 @@
+<VirtualHost 216.250.115.7:443>
+    ServerName eaglercraft.jessipro.men
+    ServerAlias *.eaglercraft.jessipro.men
+    SSLEngine on
+    SSLCertificateFile /etc/letsencrypt/live/jessi-web/fullchain.pem
+    SSLCertificateKeyFile /etc/letsencrypt/live/jessi-web/privkey.pem
+    ProxyRequests Off
+    ProxyPreserveHost On
+    ProxyTimeout 600
+    RequestHeader set X-Forwarded-Proto "https"
+    ProxyPass "/" "http://127.0.0.1:18080/" upgrade=websocket
+    ProxyPassReverse "/" "http://127.0.0.1:18080/"
+</VirtualHost>

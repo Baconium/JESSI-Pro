@@ -1,0 +1,10 @@
+.env
+jessi-config.php
+config.local.php
+*.sqlite
+*.sqlite-*
+*.db
+*.db-*
+.DS_Store
+__pycache__/
+/tests

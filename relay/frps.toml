@@ -1,0 +1,16 @@
+bindAddr = "0.0.0.0"
+bindPort = 7000
+transport.tls.force = true
+transport.tls.certFile = "/etc/jessi/fullchain.pem"
+transport.tls.keyFile = "/etc/jessi/privkey.pem"
+transport.heartbeatTimeout = 60
+allowPorts = [{ start = 30000, end = 59999 }]
+maxPortsPerClient = 11
+log.level = "error"
+
+[[httpPlugins]]
+name = "jessi"
+addr = "https://baconium.dev"
+path = "/jessi/pro/api/relay"
+tlsVerify = true
+ops = ["Login","NewProxy","Ping","NewWorkConn"]

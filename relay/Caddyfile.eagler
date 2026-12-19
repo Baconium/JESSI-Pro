@@ -1,0 +1,7 @@
+*.eaglercraft.example.org {
+	tls /etc/jessi/web/fullchain.pem /etc/jessi/web/privkey.pem
+	encode gzip
+	reverse_proxy 127.0.0.1:18080 {
+		header_up Host {host}
+	}
+}
