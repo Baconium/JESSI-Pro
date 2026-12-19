@@ -29,6 +29,15 @@ try {
             FOREIGN KEY (account_id) REFERENCES accounts(id) ON DELETE CASCADE,
             FOREIGN KEY (token_hash) REFERENCES tokens(token_hash) ON DELETE SET NULL
         ) ENGINE=InnoDB');
+        $db->exec('CREATE TABLE IF NOT EXISTS tunnel_names (
+            account_id BIGINT UNSIGNED NOT NULL,
+            device_hash BINARY(32) NOT NULL,
+            PRIMARY KEY (account_id, device_hash),
+            name VARCHAR(32) CHARACTER SET ascii COLLATE ascii_bin NOT NULL UNIQUE,
+            token_hash CHAR(64) CHARACTER SET ascii COLLATE ascii_bin NULL UNIQUE,
+            FOREIGN KEY (account_id) REFERENCES accounts(id) ON DELETE CASCADE,
+            FOREIGN KEY (token_hash) REFERENCES tokens(token_hash) ON DELETE SET NULL
+        ) ENGINE=InnoDB');
         $db->exec('CREATE TABLE IF NOT EXISTS login_throttle (id TINYINT UNSIGNED NOT NULL PRIMARY KEY, window_start DATETIME(6) NOT NULL, attempts INT UNSIGNED NOT NULL, CHECK (id = 1)) ENGINE=InnoDB');
         $db->exec('INSERT IGNORE INTO login_throttle (id, window_start, attempts) VALUES (1, UTC_TIMESTAMP(6), 0)');
     } elseif ($cmd === 'create') {

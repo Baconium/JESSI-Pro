@@ -31,10 +31,14 @@ try {
     if (!is_string($path) || !str_starts_with($path, $base . '/')) fail(404, 'Not found');
     $path = substr($path, strlen($base));
     require __DIR__ . '/../src/tunnels.php';
-    $routes = ['/api/tunnel' => 'POST', '/api/relay' => 'POST', '/api/login' => 'POST', '/api/logout-all-with-password' => 'POST', '/api/me' => 'GET', '/api/logout' => 'POST', '/api/logout-all' => 'POST'];
+    $routes = ['/api/name' => 'POST', '/api/route' => 'POST', '/api/tunnel' => 'POST', '/api/relay' => 'POST', '/api/login' => 'POST', '/api/logout-all-with-password' => 'POST', '/api/me' => 'GET', '/api/logout' => 'POST', '/api/logout-all' => 'POST'];
     if (!isset($routes[$path])) fail(404, 'Not found');
     if ($method !== $routes[$path]) fail(405, 'Method not allowed');
+    if ($path === '/api/route' && (!getenv('JESSI_ROUTER_IP') || ($_SERVER['REMOTE_ADDR'] ?? '') !== getenv('JESSI_ROUTER_IP'))) {
+        fail(403, 'Forbidden');
+    }
     $db = database();
+    if ($path === '/api/route') resolveTunnel($db);
     if ($path === '/api/relay') relayEvent($db);
     if ($path === '/api/login' || $path === '/api/logout-all-with-password') {
         if (!admitLogin($db)) { header('Retry-After: 60'); fail(429, 'Too many requests.'); }
@@ -89,7 +93,7 @@ try {
     }
     if ($path === '/api/me') {
         [$account] = authenticated($db);
-        respond(200, ['email' => $account['email'], 'device_limit' => (int)$account['device_limit']]);
+        respond(200, accountInfo($db, $account));
     }
     [$account, $digest] = authenticated($db);
     $db->beginTransaction();
@@ -99,6 +103,7 @@ try {
     $q = $db->prepare('SELECT account_id FROM tokens WHERE token_hash = ? AND account_id = ? FOR UPDATE');
     $q->execute([$digest, $account['id']]);
     if (!$q->fetchColumn()) { $db->rollBack(); fail(401, 'Invalid authentication.'); }
+    if ($path === '/api/name') reserveName($db, $account, $digest);
     if ($path === '/api/tunnel') startTunnel($db, (int)$account['id'], $digest);
     if ($path === '/api/logout') {
         $q = $db->prepare('DELETE FROM tokens WHERE token_hash = ?');

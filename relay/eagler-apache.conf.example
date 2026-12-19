@@ -8,6 +8,6 @@
     ProxyPreserveHost On
     ProxyTimeout 600
     RequestHeader set X-Forwarded-Proto "https"
-    ProxyPass "/" "http://127.0.0.1:18080/" upgrade=websocket
-    ProxyPassReverse "/" "http://127.0.0.1:18080/"
+    ProxyPass "/" "http://127.0.0.1:18081/" upgrade=websocket
+    ProxyPassReverse "/" "http://127.0.0.1:18081/"
 </VirtualHost>

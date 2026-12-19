@@ -1,6 +1,6 @@
 Options -Indexes
 RewriteEngine On
 RewriteRule .* - [E=HTTP_AUTHORIZATION:%{HTTP:Authorization}]
-RewriteRule ^api/(tunnel|relay|login|me|logout|logout-all|logout-all-with-password)$ index.php [L,QSA]
+RewriteRule ^api/(name|route|tunnel|relay|login|me|logout|logout-all|logout-all-with-password)$ index.php [L,QSA]
 RewriteRule ^index\.php$ - [L]
 RewriteRule ^ - [R=404,L]

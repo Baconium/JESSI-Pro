@@ -1,0 +1,19 @@
+[Unit]
+Description=JESSI Minecraft hostname router
+After=network-online.target jessi-relay.service
+Wants=network-online.target jessi-relay.service
+
+[Service]
+DynamicUser=yes
+ExecStart=/opt/jessi-relay/router
+Restart=on-failure
+RestartSec=5
+NoNewPrivileges=yes
+PrivateTmp=yes
+ProtectSystem=strict
+ProtectHome=yes
+LimitNOFILE=16384
+UMask=0077
+
+[Install]
+WantedBy=multi-user.target
