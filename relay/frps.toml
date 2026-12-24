@@ -1,5 +1,6 @@
 bindAddr = "0.0.0.0"
 bindPort = 7000
+quicBindPort = 30000
 transport.tls.force = true
 transport.tls.certFile = "/etc/jessi/fullchain.pem"
 transport.tls.keyFile = "/etc/jessi/privkey.pem"

@@ -116,8 +116,6 @@ function startTunnel(PDO $db, int $account, string $digest): never {
     $q = $db->prepare('UPDATE tunnels SET token_hash = ?, ticket_hash = ?, expires_at = UTC_TIMESTAMP(6) + INTERVAL 2 MINUTE WHERE id = ?');
     $q->execute([$digest, hash('sha256', $ticket), $slot['id']]);
     $label = bindName($db, $account, $digest) ?? $slot['label'];
-    // FRPS always registers the immutable origin. The public alias can
-    // change independently, without dropping a live game connection.
     $webHost = eaglerHost($slot['label']);
     $db->commit();
     respond(200, ['browser_address' => eaglerHost($label), 'eagler_host' => $webHost,

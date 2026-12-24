@@ -1,0 +1,17 @@
+[Unit]
+Description=JESSI direct connection
+After=network-online.target
+Wants=network-online.target
+[Service]
+DynamicUser=yes
+LoadCredential=cloudflare.ini:/etc/jessi/cloudflare.ini
+ExecStart=/opt/jessi-relay/direct -relay-ip=216.250.115.7
+NoNewPrivileges=yes
+PrivateTmp=yes
+ProtectSystem=strict
+ProtectHome=yes
+Restart=always
+RestartSec=10
+UMask=0077
+[Install]
+WantedBy=multi-user.target

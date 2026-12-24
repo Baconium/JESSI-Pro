@@ -81,11 +81,28 @@ func readVar(r io.Reader) (uint32, error) {
 func handshake(src io.Reader, domain string) (string, []byte, error) {
 	var raw bytes.Buffer
 	in := io.TeeReader(src, &raw)
-	length, err := readVar(in)
+	var first [1]byte
+	if _, err := io.ReadFull(in, first[:]); err != nil {
+		return "", nil, err
+	}
+	if first[0] == 2 {
+		return legacyLogin(in, &raw, domain)
+	}
+	if first[0] == 0xfe {
+		var next [2]byte
+		if _, err := io.ReadFull(in, next[:]); err != nil {
+			return "", nil, err
+		}
+		if next == [2]byte{1, 0xfa} {
+			return legacyPing(in, &raw, domain)
+		}
+	}
+	replay := io.MultiReader(bytes.NewReader(raw.Bytes()), in)
+	length, err := readVar(replay)
 	if err != nil || length < 7 || length > 65536 {
 		return "", nil, invalid
 	}
-	packet := &io.LimitedReader{R: in, N: int64(length)}
+	packet := &io.LimitedReader{R: replay, N: int64(length)}
 	id, err := readVar(packet)
 	if err != nil || id != 0 {
 		return "", nil, invalid

@@ -1,0 +1,20 @@
+ServerName relay.mc.jessipro.men
+<VirtualHost *:80>
+ ServerName relay.mc.jessipro.men
+ DocumentRoot /var/www/jessi-acme
+ <Directory /var/www/jessi-acme>
+  Options None
+  AllowOverride None
+  Require all granted
+ </Directory>
+</VirtualHost>
+<VirtualHost 216.250.115.7:443>
+ ServerName relay.mc.jessipro.men
+ SSLEngine on
+ SSLCertificateFile /etc/letsencrypt/live/jessi-relay/fullchain.pem
+ SSLCertificateKeyFile /etc/letsencrypt/live/jessi-relay/privkey.pem
+ <Location />
+  Require all denied
+ </Location>
+ IncludeOptional /etc/apache2/jessi-direct.inc
+</VirtualHost>

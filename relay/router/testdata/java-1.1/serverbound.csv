@@ -1,0 +1,1001 @@
+run,destination_entered_in_test,packet,offset,elapsed_ms,packet_id,type,byte_count,decoded_fields,packet_hex
+warmup,amber.mc.example.test,1,0,0.03,0x02,Handshake,15,username='Tester',020006005400650073007400650072
+warmup,amber.mc.example.test,2,15,37.19,0x01,Login request,37,protocol=23 username='Tester' seed=0 level_type='' mode=0 dimension=0 difficulty=0 height=0 players=0,01000000170006005400650073007400650072000000000000000000000000000000000000
+warmup,amber.mc.example.test,3,52,125.04,0x0D,Position and look,42,x=545.5 y=5.620000004768372 stance=7.240000009536743 z=1483.5 yaw=0.0 pitch=0.0 on_ground=False,0d40810c000000000040167ae148000000401cf5c29000000040972e0000000000000000000000000000
+warmup,amber.mc.example.test,4,94,181.29,0x0B,Position,34,x=545.5 y=5.620000004768372 stance=7.240000009536743 z=1483.5 on_ground=False,0b40810c000000000040167ae148000000401cf5c29000000040972e000000000000
+warmup,amber.mc.example.test,5,128,237.02,0x0B,Position,34,x=545.5 y=5.541600003242492 stance=7.161600008010864 z=1483.5 on_ground=False,0b40810c000000000040162a9930f5c28f401ca57a78f5c28f40972e000000000000
+warmup,amber.mc.example.test,6,162,292.48,0x0B,Position,34,x=545.5 y=5.38636799872589 stance=7.006368003494262 z=1483.5 on_ground=False,0b40810c000000000040158ba40d7afea3401c0685557afea340972e000000000000
+warmup,amber.mc.example.test,7,196,345.42,0x0B,Position,34,x=545.5 y=5.155840629812927 stance=6.775840634581298 z=1483.5 on_ground=False,0b40810c000000000040149f94afa1bcfe401b1a75f7a1bcfe40972e000000000000
+warmup,amber.mc.example.test,8,230,399.1,0x0B,Position,34,x=545.5 y=4.851523802355382 stance=6.471523807123754 z=1483.5 on_ground=False,0b40810c0000000000401367f5db0b871a4019e2d7230b871a40972e000000000000
+warmup,amber.mc.example.test,9,264,452.63,0x0B,Position,34,x=545.5 y=4.474893304116727 stance=6.094893308885099 z=1483.5 on_ground=False,0b40810c00000000004011e64a6e2915394018612bb629153940972e000000000000
+warmup,amber.mc.example.test,10,298,505.13,0x0B,Position,34,x=545.5 y=4.02739540713331 stance=5.647395411901681 z=1483.5 on_ground=False,0b40810c000000000040101c0d8aa6caed401696eed2a6caed40972e000000000000
+warmup,amber.mc.example.test,11,332,558.02,0x0B,Position,34,x=545.5 y=4.0 stance=5.620000004768372 z=1483.5 on_ground=True,0b40810c0000000000401000000000000040167ae14800000040972e000000000001
+warmup,amber.mc.example.test,12,366,609.28,0x0A,Player ground state,2,on_ground=True,0a01
+warmup,amber.mc.example.test,13,368,664.08,0x0A,Player ground state,2,on_ground=True,0a01
+warmup,amber.mc.example.test,14,370,714.76,0x0A,Player ground state,2,on_ground=True,0a01
+warmup,amber.mc.example.test,15,372,767.19,0x0A,Player ground state,2,on_ground=True,0a01
+warmup,amber.mc.example.test,16,374,822.77,0x0A,Player ground state,2,on_ground=True,0a01
+warmup,amber.mc.example.test,17,376,876.93,0x0A,Player ground state,2,on_ground=True,0a01
+warmup,amber.mc.example.test,18,378,933.09,0x0A,Player ground state,2,on_ground=True,0a01
+warmup,amber.mc.example.test,19,380,984.2,0x0A,Player ground state,2,on_ground=True,0a01
+warmup,amber.mc.example.test,20,382,1040.34,0x0A,Player ground state,2,on_ground=True,0a01
+warmup,amber.mc.example.test,21,384,1090.35,0x00,Keep-alive,5,keep_alive_id=-2035786218,0086a85e16
+warmup,amber.mc.example.test,22,389,1092.95,0x0A,Player ground state,2,on_ground=True,0a01
+warmup,amber.mc.example.test,23,391,1143.34,0x0A,Player ground state,2,on_ground=True,0a01
+warmup,amber.mc.example.test,24,393,1198.41,0x0A,Player ground state,2,on_ground=True,0a01
+warmup,amber.mc.example.test,25,395,1251.02,0x0A,Player ground state,2,on_ground=True,0a01
+warmup,amber.mc.example.test,26,397,1303.16,0x0A,Player ground state,2,on_ground=True,0a01
+warmup,amber.mc.example.test,27,399,1358.86,0x0A,Player ground state,2,on_ground=True,0a01
+warmup,amber.mc.example.test,28,401,1414.32,0x0A,Player ground state,2,on_ground=True,0a01
+warmup,amber.mc.example.test,29,403,1464.59,0x0A,Player ground state,2,on_ground=True,0a01
+warmup,amber.mc.example.test,30,405,1520.04,0x0A,Player ground state,2,on_ground=True,0a01
+warmup,amber.mc.example.test,31,407,1575.84,0x0A,Player ground state,2,on_ground=True,0a01
+warmup,amber.mc.example.test,32,409,1628.9,0x0A,Player ground state,2,on_ground=True,0a01
+warmup,amber.mc.example.test,33,411,1684.68,0x0A,Player ground state,2,on_ground=True,0a01
+warmup,amber.mc.example.test,34,413,1737.39,0x0A,Player ground state,2,on_ground=True,0a01
+warmup,amber.mc.example.test,35,415,1791.99,0x0A,Player ground state,2,on_ground=True,0a01
+warmup,amber.mc.example.test,36,417,1843.42,0x0A,Player ground state,2,on_ground=True,0a01
+warmup,amber.mc.example.test,37,419,1894.45,0x0A,Player ground state,2,on_ground=True,0a01
+warmup,amber.mc.example.test,38,421,1950.21,0x0A,Player ground state,2,on_ground=True,0a01
+warmup,amber.mc.example.test,39,423,2001.24,0x0A,Player ground state,2,on_ground=True,0a01
+warmup,amber.mc.example.test,40,425,2052.8,0x0A,Player ground state,2,on_ground=True,0a01
+warmup,amber.mc.example.test,41,427,2052.8,0x03,Chat,59,message='Hello from the loopback test',03001c00480065006c006c006f002000660072006f006d00200074006800650020006c006f006f0070006200610063006b00200074006500730074
+warmup,amber.mc.example.test,42,486,2104.13,0x0A,Player ground state,2,on_ground=True,0a01
+warmup,amber.mc.example.test,43,488,2152.23,0x00,Keep-alive,5,keep_alive_id=1339622559,004fd9049f
+warmup,amber.mc.example.test,44,493,2154.76,0x0A,Player ground state,2,on_ground=True,0a01
+warmup,amber.mc.example.test,45,495,2205.87,0x0A,Player ground state,2,on_ground=True,0a01
+warmup,amber.mc.example.test,46,497,2260.53,0x0A,Player ground state,2,on_ground=True,0a01
+warmup,amber.mc.example.test,47,499,2314.04,0x0A,Player ground state,2,on_ground=True,0a01
+warmup,amber.mc.example.test,48,501,2366.46,0x0A,Player ground state,2,on_ground=True,0a01
+warmup,amber.mc.example.test,49,503,2419.36,0x0A,Player ground state,2,on_ground=True,0a01
+warmup,amber.mc.example.test,50,505,2474.63,0x0A,Player ground state,2,on_ground=True,0a01
+warmup,amber.mc.example.test,51,507,2528.27,0x0A,Player ground state,2,on_ground=True,0a01
+warmup,amber.mc.example.test,52,509,2582.52,0x0A,Player ground state,2,on_ground=True,0a01
+warmup,amber.mc.example.test,53,511,2636.8,0x0A,Player ground state,2,on_ground=True,0a01
+warmup,amber.mc.example.test,54,513,2692.87,0x0A,Player ground state,2,on_ground=True,0a01
+warmup,amber.mc.example.test,55,515,2746.99,0x0A,Player ground state,2,on_ground=True,0a01
+warmup,amber.mc.example.test,56,517,2798.7,0x0A,Player ground state,2,on_ground=True,0a01
+warmup,amber.mc.example.test,57,519,2854.18,0x0A,Player ground state,2,on_ground=True,0a01
+warmup,amber.mc.example.test,58,521,2909.05,0x0A,Player ground state,2,on_ground=True,0a01
+warmup,amber.mc.example.test,59,523,2964.53,0x0A,Player ground state,2,on_ground=True,0a01
+warmup,amber.mc.example.test,60,525,3018.86,0x0A,Player ground state,2,on_ground=True,0a01
+warmup,amber.mc.example.test,61,527,3073.46,0x0A,Player ground state,2,on_ground=True,0a01
+warmup,amber.mc.example.test,62,529,3126.32,0x0A,Player ground state,2,on_ground=True,0a01
+warmup,amber.mc.example.test,63,531,3126.32,0x12,Animation,6,entity=19 animation=1,120000001301
+warmup,amber.mc.example.test,64,537,3181.86,0x0A,Player ground state,2,on_ground=True,0a01
+warmup,amber.mc.example.test,65,539,3233.5,0x00,Keep-alive,5,keep_alive_id=1496230620,00592eaadc
+warmup,amber.mc.example.test,66,544,3235.98,0x0A,Player ground state,2,on_ground=True,0a01
+warmup,amber.mc.example.test,67,546,3287.23,0x0A,Player ground state,2,on_ground=True,0a01
+warmup,amber.mc.example.test,68,548,3342.42,0x0A,Player ground state,2,on_ground=True,0a01
+warmup,amber.mc.example.test,69,550,3395.77,0x0A,Player ground state,2,on_ground=True,0a01
+warmup,amber.mc.example.test,70,552,3450.89,0x0A,Player ground state,2,on_ground=True,0a01
+warmup,amber.mc.example.test,71,554,3506.22,0x0A,Player ground state,2,on_ground=True,0a01
+warmup,amber.mc.example.test,72,556,3556.65,0x0A,Player ground state,2,on_ground=True,0a01
+warmup,amber.mc.example.test,73,558,3611.08,0x0A,Player ground state,2,on_ground=True,0a01
+warmup,amber.mc.example.test,74,560,3666.35,0x0A,Player ground state,2,on_ground=True,0a01
+warmup,amber.mc.example.test,75,562,3718.76,0x0A,Player ground state,2,on_ground=True,0a01
+warmup,amber.mc.example.test,76,564,3774.07,0x0A,Player ground state,2,on_ground=True,0a01
+warmup,amber.mc.example.test,77,566,3828.77,0x0A,Player ground state,2,on_ground=True,0a01
+warmup,amber.mc.example.test,78,568,3883.71,0x0A,Player ground state,2,on_ground=True,0a01
+warmup,amber.mc.example.test,79,570,3938.85,0x0A,Player ground state,2,on_ground=True,0a01
+warmup,amber.mc.example.test,80,572,3993.72,0x0A,Player ground state,2,on_ground=True,0a01
+warmup,amber.mc.example.test,81,574,4044.52,0x0A,Player ground state,2,on_ground=True,0a01
+warmup,amber.mc.example.test,82,576,4099.63,0x0A,Player ground state,2,on_ground=True,0a01
+warmup,amber.mc.example.test,83,578,4150.7,0x0A,Player ground state,2,on_ground=True,0a01
+warmup,amber.mc.example.test,84,580,4205.99,0x0A,Player ground state,2,on_ground=True,0a01
+warmup,amber.mc.example.test,85,582,4257.74,0x00,Keep-alive,5,keep_alive_id=-1774538439,00963ab139
+warmup,amber.mc.example.test,86,587,4260.3,0x0A,Player ground state,2,on_ground=True,0a01
+warmup,amber.mc.example.test,87,589,4315.58,0x0A,Player ground state,2,on_ground=True,0a01
+warmup,amber.mc.example.test,88,591,4370.83,0x0A,Player ground state,2,on_ground=True,0a01
+warmup,amber.mc.example.test,89,593,4421.12,0x0A,Player ground state,2,on_ground=True,0a01
+warmup,amber.mc.example.test,90,595,4473.59,0x0A,Player ground state,2,on_ground=True,0a01
+warmup,amber.mc.example.test,91,597,4526.31,0x0A,Player ground state,2,on_ground=True,0a01
+warmup,amber.mc.example.test,92,599,4578.78,0x0A,Player ground state,2,on_ground=True,0a01
+warmup,amber.mc.example.test,93,601,4634.14,0x0A,Player ground state,2,on_ground=True,0a01
+warmup,amber.mc.example.test,94,603,4689.11,0x0A,Player ground state,2,on_ground=True,0a01
+warmup,amber.mc.example.test,95,605,4743.28,0x0A,Player ground state,2,on_ground=True,0a01
+warmup,amber.mc.example.test,96,607,4796.79,0x0A,Player ground state,2,on_ground=True,0a01
+warmup,amber.mc.example.test,97,609,4848.6,0x0A,Player ground state,2,on_ground=True,0a01
+warmup,amber.mc.example.test,98,611,4899.25,0x0A,Player ground state,2,on_ground=True,0a01
+warmup,amber.mc.example.test,99,613,4952.98,0x0A,Player ground state,2,on_ground=True,0a01
+warmup,amber.mc.example.test,100,615,5004.22,0x0A,Player ground state,2,on_ground=True,0a01
+warmup,amber.mc.example.test,101,617,5054.73,0x0A,Player ground state,2,on_ground=True,0a01
+warmup,amber.mc.example.test,102,619,5105.75,0x0A,Player ground state,2,on_ground=True,0a01
+warmup,amber.mc.example.test,103,621,5160.93,0x0A,Player ground state,2,on_ground=True,0a01
+warmup,amber.mc.example.test,104,623,5213.17,0x0A,Player ground state,2,on_ground=True,0a01
+warmup,amber.mc.example.test,105,625,5268.47,0x0A,Player ground state,2,on_ground=True,0a01
+warmup,amber.mc.example.test,106,627,5316.57,0x00,Keep-alive,5,keep_alive_id=1688493352,0064a45d28
+warmup,amber.mc.example.test,107,632,5319.06,0x0A,Player ground state,2,on_ground=True,0a01
+warmup,amber.mc.example.test,108,634,5374.3,0x0A,Player ground state,2,on_ground=True,0a01
+warmup,amber.mc.example.test,109,636,5429.39,0x0A,Player ground state,2,on_ground=True,0a01
+warmup,amber.mc.example.test,110,638,5481.48,0x0A,Player ground state,2,on_ground=True,0a01
+warmup,amber.mc.example.test,111,640,5532.46,0x0A,Player ground state,2,on_ground=True,0a01
+warmup,amber.mc.example.test,112,642,5588.15,0x0A,Player ground state,2,on_ground=True,0a01
+warmup,amber.mc.example.test,113,644,5641.19,0x0A,Player ground state,2,on_ground=True,0a01
+warmup,amber.mc.example.test,114,646,5694.41,0x0A,Player ground state,2,on_ground=True,0a01
+warmup,amber.mc.example.test,115,648,5749.7,0x0A,Player ground state,2,on_ground=True,0a01
+warmup,amber.mc.example.test,116,650,5801.64,0x0A,Player ground state,2,on_ground=True,0a01
+warmup,amber.mc.example.test,117,652,5857.2,0x0A,Player ground state,2,on_ground=True,0a01
+warmup,amber.mc.example.test,118,654,5911.82,0x0A,Player ground state,2,on_ground=True,0a01
+warmup,amber.mc.example.test,119,656,5963.63,0x0A,Player ground state,2,on_ground=True,0a01
+warmup,amber.mc.example.test,120,658,6018.98,0x0A,Player ground state,2,on_ground=True,0a01
+warmup,amber.mc.example.test,121,660,6073.97,0x0A,Player ground state,2,on_ground=True,0a01
+warmup,amber.mc.example.test,122,662,6128.31,0x0A,Player ground state,2,on_ground=True,0a01
+warmup,amber.mc.example.test,123,664,6183.66,0x0A,Player ground state,2,on_ground=True,0a01
+warmup,amber.mc.example.test,124,666,6235.66,0x0A,Player ground state,2,on_ground=True,0a01
+warmup,amber.mc.example.test,125,668,6290.81,0x0A,Player ground state,2,on_ground=True,0a01
+warmup,amber.mc.example.test,126,670,6339.33,0x00,Keep-alive,5,keep_alive_id=-1454656946,00a94bb24e
+warmup,amber.mc.example.test,127,675,6341.54,0x0A,Player ground state,2,on_ground=True,0a01
+warmup,amber.mc.example.test,128,677,6393.64,0x0A,Player ground state,2,on_ground=True,0a01
+warmup,amber.mc.example.test,129,679,6448.57,0x0A,Player ground state,2,on_ground=True,0a01
+warmup,amber.mc.example.test,130,681,6500.48,0x0A,Player ground state,2,on_ground=True,0a01
+warmup,amber.mc.example.test,131,683,6552.59,0x0A,Player ground state,2,on_ground=True,0a01
+warmup,amber.mc.example.test,132,685,6605.79,0xFF,Disconnect,19,message='Quitting',ff0008005100750069007400740069006e0067
+amber,amber.mc.example.test,1,0,0.04,0x02,Handshake,15,username='Tester',020006005400650073007400650072
+amber,amber.mc.example.test,2,15,38.06,0x01,Login request,37,protocol=23 username='Tester' seed=0 level_type='' mode=0 dimension=0 difficulty=0 height=0 players=0,01000000170006005400650073007400650072000000000000000000000000000000000000
+amber,amber.mc.example.test,3,52,130.44,0x0D,Position and look,42,x=545.5 y=4.0 stance=5.620000004768372 z=1483.5 yaw=0.0 pitch=0.0 on_ground=False,0d40810c0000000000401000000000000040167ae14800000040972e0000000000000000000000000000
+amber,amber.mc.example.test,4,94,185.94,0x0B,Position,34,x=545.5 y=4.0 stance=5.620000004768372 z=1483.5 on_ground=False,0b40810c0000000000401000000000000040167ae14800000040972e000000000000
+amber,amber.mc.example.test,5,128,242.27,0x0A,Player ground state,2,on_ground=True,0a01
+amber,amber.mc.example.test,6,130,297.92,0x0A,Player ground state,2,on_ground=True,0a01
+amber,amber.mc.example.test,7,132,352.16,0x0A,Player ground state,2,on_ground=True,0a01
+amber,amber.mc.example.test,8,134,404.58,0x0A,Player ground state,2,on_ground=True,0a01
+amber,amber.mc.example.test,9,136,457.85,0x0A,Player ground state,2,on_ground=True,0a01
+amber,amber.mc.example.test,10,138,510.28,0x0A,Player ground state,2,on_ground=True,0a01
+amber,amber.mc.example.test,11,140,563.69,0x0A,Player ground state,2,on_ground=True,0a01
+amber,amber.mc.example.test,12,142,619.0,0x0A,Player ground state,2,on_ground=True,0a01
+amber,amber.mc.example.test,13,144,672.78,0x0A,Player ground state,2,on_ground=True,0a01
+amber,amber.mc.example.test,14,146,726.38,0x0A,Player ground state,2,on_ground=True,0a01
+amber,amber.mc.example.test,15,148,777.48,0x0A,Player ground state,2,on_ground=True,0a01
+amber,amber.mc.example.test,16,150,829.55,0x0A,Player ground state,2,on_ground=True,0a01
+amber,amber.mc.example.test,17,152,884.29,0x0A,Player ground state,2,on_ground=True,0a01
+amber,amber.mc.example.test,18,154,936.97,0x0A,Player ground state,2,on_ground=True,0a01
+amber,amber.mc.example.test,19,156,989.62,0x0A,Player ground state,2,on_ground=True,0a01
+amber,amber.mc.example.test,20,158,1040.86,0x0A,Player ground state,2,on_ground=True,0a01
+amber,amber.mc.example.test,21,160,1090.25,0x00,Keep-alive,5,keep_alive_id=810139063,003049bdb7
+amber,amber.mc.example.test,22,165,1092.75,0x0A,Player ground state,2,on_ground=True,0a01
+amber,amber.mc.example.test,23,167,1147.89,0x0A,Player ground state,2,on_ground=True,0a01
+amber,amber.mc.example.test,24,169,1202.05,0x0A,Player ground state,2,on_ground=True,0a01
+amber,amber.mc.example.test,25,171,1255.19,0x0A,Player ground state,2,on_ground=True,0a01
+amber,amber.mc.example.test,26,173,1306.07,0x0A,Player ground state,2,on_ground=True,0a01
+amber,amber.mc.example.test,27,175,1361.71,0x0A,Player ground state,2,on_ground=True,0a01
+amber,amber.mc.example.test,28,177,1417.18,0x0A,Player ground state,2,on_ground=True,0a01
+amber,amber.mc.example.test,29,179,1470.96,0x0A,Player ground state,2,on_ground=True,0a01
+amber,amber.mc.example.test,30,181,1523.42,0x0A,Player ground state,2,on_ground=True,0a01
+amber,amber.mc.example.test,31,183,1579.1,0x0A,Player ground state,2,on_ground=True,0a01
+amber,amber.mc.example.test,32,185,1632.17,0x0A,Player ground state,2,on_ground=True,0a01
+amber,amber.mc.example.test,33,187,1684.53,0x0A,Player ground state,2,on_ground=True,0a01
+amber,amber.mc.example.test,34,189,1735.73,0x0A,Player ground state,2,on_ground=True,0a01
+amber,amber.mc.example.test,35,191,1789.26,0x0A,Player ground state,2,on_ground=True,0a01
+amber,amber.mc.example.test,36,193,1840.39,0x0A,Player ground state,2,on_ground=True,0a01
+amber,amber.mc.example.test,37,195,1895.89,0x0A,Player ground state,2,on_ground=True,0a01
+amber,amber.mc.example.test,38,197,1951.26,0x0A,Player ground state,2,on_ground=True,0a01
+amber,amber.mc.example.test,39,199,2007.19,0x0A,Player ground state,2,on_ground=True,0a01
+amber,amber.mc.example.test,40,201,2062.21,0x0A,Player ground state,2,on_ground=True,0a01
+amber,amber.mc.example.test,41,203,2062.21,0x03,Chat,59,message='Hello from the loopback test',03001c00480065006c006c006f002000660072006f006d00200074006800650020006c006f006f0070006200610063006b00200074006500730074
+amber,amber.mc.example.test,42,262,2116.34,0x00,Keep-alive,5,keep_alive_id=751204494,002cc6788e
+amber,amber.mc.example.test,43,267,2118.93,0x0A,Player ground state,2,on_ground=True,0a01
+amber,amber.mc.example.test,44,269,2169.46,0x0A,Player ground state,2,on_ground=True,0a01
+amber,amber.mc.example.test,45,271,2222.31,0x0A,Player ground state,2,on_ground=True,0a01
+amber,amber.mc.example.test,46,273,2275.3,0x0A,Player ground state,2,on_ground=True,0a01
+amber,amber.mc.example.test,47,275,2331.14,0x0A,Player ground state,2,on_ground=True,0a01
+amber,amber.mc.example.test,48,277,2385.66,0x0A,Player ground state,2,on_ground=True,0a01
+amber,amber.mc.example.test,49,279,2441.64,0x0A,Player ground state,2,on_ground=True,0a01
+amber,amber.mc.example.test,50,281,2497.21,0x0A,Player ground state,2,on_ground=True,0a01
+amber,amber.mc.example.test,51,283,2550.93,0x0A,Player ground state,2,on_ground=True,0a01
+amber,amber.mc.example.test,52,285,2603.31,0x0A,Player ground state,2,on_ground=True,0a01
+amber,amber.mc.example.test,53,287,2659.14,0x0A,Player ground state,2,on_ground=True,0a01
+amber,amber.mc.example.test,54,289,2710.92,0x0A,Player ground state,2,on_ground=True,0a01
+amber,amber.mc.example.test,55,291,2763.67,0x0A,Player ground state,2,on_ground=True,0a01
+amber,amber.mc.example.test,56,293,2818.98,0x0A,Player ground state,2,on_ground=True,0a01
+amber,amber.mc.example.test,57,295,2874.16,0x0A,Player ground state,2,on_ground=True,0a01
+amber,amber.mc.example.test,58,297,2925.87,0x0A,Player ground state,2,on_ground=True,0a01
+amber,amber.mc.example.test,59,299,2981.57,0x0A,Player ground state,2,on_ground=True,0a01
+amber,amber.mc.example.test,60,301,3035.14,0x0A,Player ground state,2,on_ground=True,0a01
+amber,amber.mc.example.test,61,303,3086.79,0x0A,Player ground state,2,on_ground=True,0a01
+amber,amber.mc.example.test,62,305,3140.05,0x0A,Player ground state,2,on_ground=True,0a01
+amber,amber.mc.example.test,63,307,3140.05,0x12,Animation,6,entity=20 animation=1,120000001401
+amber,amber.mc.example.test,64,313,3189.87,0x00,Keep-alive,5,keep_alive_id=691561652,00293864b4
+amber,amber.mc.example.test,65,318,3192.28,0x0A,Player ground state,2,on_ground=True,0a01
+amber,amber.mc.example.test,66,320,3242.67,0x0A,Player ground state,2,on_ground=True,0a01
+amber,amber.mc.example.test,67,322,3295.93,0x0A,Player ground state,2,on_ground=True,0a01
+amber,amber.mc.example.test,68,324,3347.6,0x0A,Player ground state,2,on_ground=True,0a01
+amber,amber.mc.example.test,69,326,3401.85,0x0A,Player ground state,2,on_ground=True,0a01
+amber,amber.mc.example.test,70,328,3457.19,0x0A,Player ground state,2,on_ground=True,0a01
+amber,amber.mc.example.test,71,330,3508.67,0x0A,Player ground state,2,on_ground=True,0a01
+amber,amber.mc.example.test,72,332,3559.33,0x0A,Player ground state,2,on_ground=True,0a01
+amber,amber.mc.example.test,73,334,3613.96,0x0A,Player ground state,2,on_ground=True,0a01
+amber,amber.mc.example.test,74,336,3669.55,0x0B,Position,34,x=545.5 y=4.0 stance=5.620000004768372 z=1483.5979999899864 on_ground=True,0b40810c0000000000401000000000000040167ae14800000040972e645a1c000001
+amber,amber.mc.example.test,75,370,3725.02,0x0B,Position,34,x=545.5 y=4.0 stance=5.620000004768372 z=1483.7495079807204 on_ground=True,0b40810c0000000000401000000000000040167ae14800000040972eff7f05252401
+amber,amber.mc.example.test,76,404,3779.89,0x0B,Position,34,x=545.5 y=4.0 stance=5.620000004768372 z=1483.930231343256 on_ground=True,0b40810c0000000000401000000000000040167ae14800000040972fb88e90b3ff01
+amber,amber.mc.example.test,77,438,3833.79,0x0B,Position,34,x=545.5 y=4.0 stance=5.620000004768372 z=1484.1269063006484 on_ground=True,0b40810c0000000000401000000000000040167ae14800000040973081f3b9abc401
+amber,amber.mc.example.test,78,472,3888.63,0x0B,Position,34,x=545.5 y=4.0 stance=5.620000004768372 z=1484.3322908298442 on_ground=True,0b40810c0000000000401000000000000040167ae14800000040973154440c1bc401
+amber,amber.mc.example.test,79,506,3940.98,0x0B,Position,34,x=545.5 y=4.0 stance=5.620000004768372 z=1484.5424307857968 on_ground=True,0b40810c0000000000401000000000000040167ae1480000004097322b72f9d55d01
+amber,amber.mc.example.test,80,540,3995.32,0x0B,Position,34,x=545.5 y=4.0 stance=5.620000004768372 z=1484.7551672050602 on_ground=True,0b40810c0000000000401000000000000040167ae148000000409733054a8d42fb01
+amber,amber.mc.example.test,81,574,4049.4,0x0D,Position and look,42,x=545.494872327894 y=4.0 stance=5.620000004768372 z=1484.9691870563454 yaw=3.0 pitch=0.0 on_ground=True,0d40810bf57f9f8000401000000000000040167ae148000000409733e072925ad7404000000000000001
+amber,amber.mc.example.test,82,616,4102.49,0x0D,Position and look,42,x=545.4818313224565 y=4.0 stance=5.620000004768372 z=1485.1835053004413 yaw=6.0 pitch=0.0 on_ground=True,0d40810bdaca61611d401000000000000040167ae148000000409734bbe8d0402740c000000000000001
+amber,amber.mc.example.test,83,658,4157.73,0x0D,Position and look,42,x=545.4593840695059 y=4.0 stance=5.620000004768372 z=1485.39731710687 yaw=9.0 pitch=0.0 on_ground=True,0d40810bacd18e16a6401000000000000040167ae14800000040973596da4bb098411000000000000001
+amber,amber.mc.example.test,84,700,4210.65,0x00,Keep-alive,5,keep_alive_id=510510217,001e6dc489
+amber,amber.mc.example.test,85,705,4213.35,0x0D,Position and look,42,x=545.4267574255509 y=4.0 stance=5.620000004768372 z=1485.6099178645256 yaw=12.0 pitch=0.0 on_ground=True,0d40810b69ffcc1088401000000000000040167ae148000000409736708e4f0589414000000000000001
+amber,amber.mc.example.test,86,747,4267.75,0x0D,Position and look,42,x=545.3835850646333 y=4.0 stance=5.620000004768372 z=1485.8206602376345 yaw=15.0 pitch=0.0 on_ground=True,0d40810b11950bdeac401000000000000040167ae148000000409737485b284712417000000000000001
+amber,amber.mc.example.test,87,789,4323.11,0x0D,Position and look,42,x=545.3297364401071 y=4.0 stance=5.620000004768372 z=1486.028931433563 yaw=18.0 pitch=0.0 on_ground=True,0d40810aa34cdbd47a401000000000000040167ae1480000004097381da033a3eb419000000000000001
+amber,amber.mc.example.test,88,831,4378.32,0x0D,Position and look,42,x=545.2652232170841 y=4.0 stance=5.620000004768372 z=1486.2341415286471 yaw=21.0 pitch=0.0 on_ground=True,0d40810a1f2d599c21401000000000000040167ae148000000409738efc2cc00b341a800000000000001
+amber,amber.mc.example.test,89,873,4433.24,0x0D,Position and look,42,x=545.1901393779558 y=4.0 stance=5.620000004768372 z=1486.4357139499484 yaw=24.0 pitch=0.0 on_ground=True,0d4081098567cb5004401000000000000040167ae148000000409739be2bcc35c241c000000000000001
+amber,amber.mc.example.test,90,915,4488.89,0x0D,Position and look,42,x=545.14914359703 y=4.0 stance=5.620000004768372 z=1486.5457725047625 yaw=27.0 pitch=0.0 on_ground=True,0d408109317232bd37401000000000000040167ae14800000040973a2edefccc0b41d800000000000001
+amber,amber.mc.example.test,91,957,4542.56,0x0D,Position and look,42,x=545.1267598980446 y=4.0 stance=5.620000004768372 z=1486.6058644826708 yaw=30.0 pitch=0.0 on_ground=True,0d408109039ab1845e401000000000000040167ae14800000040973a6c67bd2b8441f000000000000001
+amber,amber.mc.example.test,92,999,4597.75,0x0D,Position and look,42,x=545.114538396979 y=4.0 stance=5.620000004768372 z=1486.6386747064198 yaw=33.0 pitch=0.0 on_ground=True,0d408108ea931b694a401000000000000040167ae14800000040973a8e00be036c420400000000000001
+amber,amber.mc.example.test,93,1041,4653.19,0x0D,Position and look,42,x=545.1078654566221 y=4.0 stance=5.620000004768372 z=1486.6565890906675 yaw=36.0 pitch=0.0 on_ground=True,0d408108dce890847b401000000000000040167ae14800000040973aa058e3fd4f421000000000000001
+amber,amber.mc.example.test,94,1083,4705.93,0x0D,Position and look,42,x=545.104222030764 y=4.0 stance=5.620000004768372 z=1486.666370345603 yaw=39.0 pitch=0.0 on_ground=True,0d408108d5725c2d3c401000000000000040167ae14800000040973aaa5cfce58e421c00000000000001
+amber,amber.mc.example.test,95,1125,4761.24,0x0B,Position,34,x=545.1022327200145 y=4.0 stance=5.620000004768372 z=1486.671710911418 on_ground=True,0b408108d15f636859401000000000000040167ae14800000040973aafd4fc33a001
+amber,amber.mc.example.test,96,1159,4816.86,0x0B,Position,34,x=545.1011465562191 y=4.0 stance=5.620000004768372 z=1486.6746268606917 on_ground=True,0b408108cf25ecf883401000000000000040167ae14800000040973ab2d1623eb201
+amber,amber.mc.example.test,97,1193,4868.77,0x0B,Position,34,x=545.1005535107179 y=4.0 stance=5.620000004768372 z=1486.6762189691801 on_ground=True,0b408108cdeeffc040401000000000000040167ae14800000040973ab472bed64101
+amber,amber.mc.example.test,98,1227,4922.29,0x0B,Position,34,x=545.1002297078367 y=4.0 stance=5.620000004768372 z=1486.6770882605158 on_ground=True,0b408108cd453ba9f8401000000000000040167ae14800000040973ab5569ffdaf01
+amber,amber.mc.example.test,99,1261,4978.23,0x0B,Position,34,x=545.100052911443 y=4.0 stance=5.620000004768372 z=1486.6775628936402 on_ground=True,0b408108cce88a7423401000000000000040167ae14800000040973ab5d30c14ac01
+amber,amber.mc.example.test,100,1295,5032.85,0x0B,Position,34,x=545.0999563806008 y=4.0 stance=5.620000004768372 z=1486.6778220433562 on_ground=True,0b408108ccb5ee4da8401000000000000040167ae14800000040973ab616fb52e401
+amber,amber.mc.example.test,101,1329,5085.83,0x0B,Position,34,x=545.0999036747548 y=4.0 stance=5.620000004768372 z=1486.6779635391176 on_ground=True,0b408108cc9a4c3e94401000000000000040167ae14800000040973ab63c12f19001
+amber,amber.mc.example.test,102,1363,5140.93,0x0B,Position,34,x=545.0998748973597 y=4.0 stance=5.620000004768372 z=1486.6780407958124 on_ground=True,0b408108cc8b35cecf401000000000000040167ae14800000040973ab650538d7901
+amber,amber.mc.example.test,103,1397,5193.12,0x0B,Position,34,x=545.0998591849001 y=4.0 stance=5.620000004768372 z=1486.6780829779725 on_ground=True,0b408108cc82f8eacf401000000000000040167ae14800000040973ab65b62597701
+amber,amber.mc.example.test,104,1431,5244.14,0x0B,Position,34,x=545.0998506058961 y=4.0 stance=5.620000004768372 z=1486.6781060094347 on_ground=True,0b408108cc7e79767a401000000000000040167ae14800000040973ab6616bf6f901
+amber,amber.mc.example.test,105,1465,5292.01,0x00,Keep-alive,5,keep_alive_id=1223908219,0048f35b7b
+amber,amber.mc.example.test,106,1470,5294.64,0x0B,Position,34,x=545.0998459217594 y=4.0 stance=5.620000004768372 z=1486.6781185846146 on_ground=True,0b408108cc7c04c4c4401000000000000040167ae14800000040973ab664b7deeb01
+amber,amber.mc.example.test,107,1504,5350.04,0x0B,Position,34,x=545.0998433642205 y=4.0 stance=5.620000004768372 z=1486.6781254506636 on_ground=True,0b408108cc7aad8066401000000000000040167ae14800000040973ab66684a4be01
+amber,amber.mc.example.test,108,1538,5402.29,0x0B,Position,34,x=545.0998419678041 y=4.0 stance=5.620000004768372 z=1486.678129199527 on_ground=True,0b408108cc79f213e5401000000000000040167ae14800000040973ab6678039b901
+amber,amber.mc.example.test,109,1572,5457.77,0x0B,Position,34,x=545.0998412053606 y=4.0 stance=5.620000004768372 z=1486.6781312464063 on_ground=True,0b408108cc798bbe89401000000000000040167ae14800000040973ab6680996d801
+amber,amber.mc.example.test,110,1606,5511.82,0x0B,Position,34,x=545.0998407890664 y=4.0 stance=5.620000004768372 z=1486.6781323640027 on_ground=True,0b408108cc7953dec7401000000000000040167ae14800000040973ab66854970101
+amber,amber.mc.example.test,111,1640,5566.47,0x0B,Position,34,x=545.0998405617698 y=4.0 stance=5.620000004768372 z=1486.6781329742105 on_ground=True,0b408108cc79355ced401000000000000040167ae14800000040973ab6687d8a4b01
+amber,amber.mc.example.test,112,1674,5616.11,0x0B,Position,34,x=545.0998404376659 y=4.0 stance=5.620000004768372 z=1486.6781333073839 on_ground=True,0b408108cc7924b4bf401000000000000040167ae14800000040973ab66893e62b01
+amber,amber.mc.example.test,113,1708,5670.81,0x0B,Position,34,x=545.0998403699051 y=4.0 stance=5.620000004768372 z=1486.6781334892967 on_ground=True,0b408108cc791b9c81401000000000000040167ae14800000040973ab668a01b6801
+amber,amber.mc.example.test,114,1742,5726.09,0x0B,Position,34,x=545.0998403329078 y=4.0 stance=5.620000004768372 z=1486.678133588621 on_ground=True,0b408108cc7916a549401000000000000040167ae14800000040973ab668a6c5c901
+amber,amber.mc.example.test,115,1776,5781.41,0x0B,Position,34,x=545.0998403127072 y=4.0 stance=5.620000004768372 z=1486.6781336428521 on_ground=True,0b408108cc7913ef33401000000000000040167ae14800000040973ab668aa697801
+amber,amber.mc.example.test,116,1810,5834.56,0x0B,Position,34,x=545.0998403016777 y=4.0 stance=5.620000004768372 z=1486.6781336724623 on_ground=True,0b408108cc7912743a401000000000000040167ae14800000040973ab668ac662b01
+amber,amber.mc.example.test,117,1844,5886.79,0x0B,Position,34,x=545.0998402956556 y=4.0 stance=5.620000004768372 z=1486.6781336886295 on_ground=True,0b408108cc7911a54f401000000000000040167ae14800000040973ab668ad7beb01
+amber,amber.mc.example.test,118,1878,5938.84,0x0B,Position,34,x=545.0998402923675 y=4.0 stance=5.620000004768372 z=1486.6781336974568 on_ground=True,0b408108cc79113455401000000000000040167ae14800000040973ab668ae139201
+amber,amber.mc.example.test,119,1912,5992.59,0x0B,Position,34,x=545.0998402905722 y=4.0 stance=5.620000004768372 z=1486.6781337022765 on_ground=True,0b408108cc7910f6a5401000000000000040167ae14800000040973ab668ae665f01
+amber,amber.mc.example.test,120,1946,6048.05,0x0B,Position,34,x=545.099840289592 y=4.0 stance=5.620000004768372 z=1486.678133704908 on_ground=True,0b408108cc7910d4f7401000000000000040167ae14800000040973ab668ae939501
+amber,amber.mc.example.test,121,1980,6103.33,0x0B,Position,34,x=545.0998402890567 y=4.0 stance=5.620000004768372 z=1486.6781337063449 on_ground=True,0b408108cc7910c293401000000000000040167ae14800000040973ab668aeac4401
+amber,amber.mc.example.test,122,2014,6158.48,0x0B,Position,34,x=545.0998402887645 y=4.0 stance=5.620000004768372 z=1486.6781337071293 on_ground=True,0b408108cc7910b889401000000000000040167ae14800000040973ab668aeb9be01
+amber,amber.mc.example.test,123,2048,6213.95,0x0B,Position,34,x=545.099840288605 y=4.0 stance=5.620000004768372 z=1486.6781337075577 on_ground=True,0b408108cc7910b30e401000000000000040167ae14800000040973ab668aec11a01
+amber,amber.mc.example.test,124,2082,6268.91,0x0B,Position,34,x=545.099840288518 y=4.0 stance=5.620000004768372 z=1486.6781337077916 on_ground=True,0b408108cc7910b010401000000000000040167ae14800000040973ab668aec51f01
+amber,amber.mc.example.test,125,2116,6321.69,0x00,Keep-alive,5,keep_alive_id=1173054029,0045eb624d
+amber,amber.mc.example.test,126,2121,6324.19,0x0B,Position,34,x=545.0998402884704 y=4.0 stance=5.620000004768372 z=1486.6781337079194 on_ground=True,0b408108cc7910ae6e401000000000000040167ae14800000040973ab668aec75101
+amber,amber.mc.example.test,127,2155,6379.43,0x0B,Position,34,x=545.0998402884445 y=4.0 stance=5.620000004768372 z=1486.6781337079892 on_ground=True,0b408108cc7910ad8a401000000000000040167ae14800000040973ab668aec88401
+amber,amber.mc.example.test,128,2189,6430.09,0x0B,Position,34,x=545.0998402884303 y=4.0 stance=5.620000004768372 z=1486.6781337080272 on_ground=True,0b408108cc7910ad0d401000000000000040167ae14800000040973ab668aec92b01
+amber,amber.mc.example.test,129,2223,6482.47,0x0B,Position,34,x=545.0998402884226 y=4.0 stance=5.620000004768372 z=1486.6781337080479 on_ground=True,0b408108cc7910acc9401000000000000040167ae14800000040973ab668aec98601
+amber,amber.mc.example.test,130,2257,6537.82,0x0B,Position,34,x=545.0998402884184 y=4.0 stance=5.620000004768372 z=1486.6781337080592 on_ground=True,0b408108cc7910aca4401000000000000040167ae14800000040973ab668aec9b801
+amber,amber.mc.example.test,131,2291,6593.19,0x0B,Position,34,x=545.0998402884161 y=4.0 stance=5.620000004768372 z=1486.6781337080654 on_ground=True,0b408108cc7910ac90401000000000000040167ae14800000040973ab668aec9d301
+amber,amber.mc.example.test,132,2325,6648.98,0x0B,Position,34,x=545.0998402884148 y=4.0 stance=5.620000004768372 z=1486.6781337080688 on_ground=True,0b408108cc7910ac85401000000000000040167ae14800000040973ab668aec9e201
+amber,amber.mc.example.test,133,2359,6703.11,0x0B,Position,34,x=545.0998402884142 y=4.0 stance=5.620000004768372 z=1486.6781337080706 on_ground=True,0b408108cc7910ac7f401000000000000040167ae14800000040973ab668aec9ea01
+amber,amber.mc.example.test,134,2393,6756.54,0x0B,Position,34,x=545.0998402884138 y=4.0 stance=5.620000004768372 z=1486.6781337080715 on_ground=True,0b408108cc7910ac7c401000000000000040167ae14800000040973ab668aec9ee01
+amber,amber.mc.example.test,135,2427,6807.63,0x0B,Position,34,x=545.0998402884136 y=4.0 stance=5.620000004768372 z=1486.678133708072 on_ground=True,0b408108cc7910ac7a401000000000000040167ae14800000040973ab668aec9f001
+amber,amber.mc.example.test,136,2461,6858.1,0x0B,Position,34,x=545.0998402884135 y=4.0 stance=5.620000004768372 z=1486.6781337080722 on_ground=True,0b408108cc7910ac79401000000000000040167ae14800000040973ab668aec9f101
+amber,amber.mc.example.test,137,2495,6911.76,0x0B,Position,34,x=545.0998402884134 y=4.0 stance=5.620000004768372 z=1486.6781337080724 on_ground=True,0b408108cc7910ac78401000000000000040167ae14800000040973ab668aec9f201
+amber,amber.mc.example.test,138,2529,6962.11,0x0A,Player ground state,2,on_ground=True,0a01
+amber,amber.mc.example.test,139,2531,7012.6,0x0A,Player ground state,2,on_ground=True,0a01
+amber,amber.mc.example.test,140,2533,7068.02,0x0A,Player ground state,2,on_ground=True,0a01
+amber,amber.mc.example.test,141,2535,7122.91,0x0A,Player ground state,2,on_ground=True,0a01
+amber,amber.mc.example.test,142,2537,7178.48,0x0A,Player ground state,2,on_ground=True,0a01
+amber,amber.mc.example.test,143,2539,7233.67,0x0A,Player ground state,2,on_ground=True,0a01
+amber,amber.mc.example.test,144,2541,7288.93,0x0A,Player ground state,2,on_ground=True,0a01
+amber,amber.mc.example.test,145,2543,7341.86,0x0A,Player ground state,2,on_ground=True,0a01
+amber,amber.mc.example.test,146,2545,7394.12,0x00,Keep-alive,5,keep_alive_id=-1991077968,0089528fb0
+amber,amber.mc.example.test,147,2550,7396.59,0x0A,Player ground state,2,on_ground=True,0a01
+amber,amber.mc.example.test,148,2552,7450.39,0x0A,Player ground state,2,on_ground=True,0a01
+amber,amber.mc.example.test,149,2554,7504.68,0x0A,Player ground state,2,on_ground=True,0a01
+amber,amber.mc.example.test,150,2556,7559.89,0x0A,Player ground state,2,on_ground=True,0a01
+amber,amber.mc.example.test,151,2558,7614.85,0x0A,Player ground state,2,on_ground=True,0a01
+amber,amber.mc.example.test,152,2560,7670.41,0x0A,Player ground state,2,on_ground=True,0a01
+amber,amber.mc.example.test,153,2562,7725.66,0x0A,Player ground state,2,on_ground=True,0a01
+amber,amber.mc.example.test,154,2564,7781.05,0x0A,Player ground state,2,on_ground=True,0a01
+amber,amber.mc.example.test,155,2566,7836.13,0x0A,Player ground state,2,on_ground=True,0a01
+amber,amber.mc.example.test,156,2568,7890.95,0x0A,Player ground state,2,on_ground=True,0a01
+amber,amber.mc.example.test,157,2570,7943.42,0x0A,Player ground state,2,on_ground=True,0a01
+amber,amber.mc.example.test,158,2572,7998.56,0x0A,Player ground state,2,on_ground=True,0a01
+amber,amber.mc.example.test,159,2574,8052.04,0x0A,Player ground state,2,on_ground=True,0a01
+amber,amber.mc.example.test,160,2576,8103.03,0x0A,Player ground state,2,on_ground=True,0a01
+amber,amber.mc.example.test,161,2578,8158.05,0x0A,Player ground state,2,on_ground=True,0a01
+amber,amber.mc.example.test,162,2580,8210.63,0x0A,Player ground state,2,on_ground=True,0a01
+amber,amber.mc.example.test,163,2582,8265.92,0x0A,Player ground state,2,on_ground=True,0a01
+amber,amber.mc.example.test,164,2584,8316.32,0x0A,Player ground state,2,on_ground=True,0a01
+amber,amber.mc.example.test,165,2586,8371.32,0x0A,Player ground state,2,on_ground=True,0a01
+amber,amber.mc.example.test,166,2588,8420.27,0x00,Keep-alive,5,keep_alive_id=1414220420,00544b4a84
+amber,amber.mc.example.test,167,2593,8422.46,0x0A,Player ground state,2,on_ground=True,0a01
+amber,amber.mc.example.test,168,2595,8472.99,0x0A,Player ground state,2,on_ground=True,0a01
+amber,amber.mc.example.test,169,2597,8523.85,0x0A,Player ground state,2,on_ground=True,0a01
+amber,amber.mc.example.test,170,2599,8574.33,0x0A,Player ground state,2,on_ground=True,0a01
+amber,amber.mc.example.test,171,2601,8625.5,0x0A,Player ground state,2,on_ground=True,0a01
+amber,amber.mc.example.test,172,2603,8680.32,0x0A,Player ground state,2,on_ground=True,0a01
+amber,amber.mc.example.test,173,2605,8735.36,0x0A,Player ground state,2,on_ground=True,0a01
+amber,amber.mc.example.test,174,2607,8790.2,0x0A,Player ground state,2,on_ground=True,0a01
+amber,amber.mc.example.test,175,2609,8845.38,0x0A,Player ground state,2,on_ground=True,0a01
+amber,amber.mc.example.test,176,2611,8900.79,0x0A,Player ground state,2,on_ground=True,0a01
+amber,amber.mc.example.test,177,2613,8955.89,0x0A,Player ground state,2,on_ground=True,0a01
+amber,amber.mc.example.test,178,2615,9006.77,0x0A,Player ground state,2,on_ground=True,0a01
+amber,amber.mc.example.test,179,2617,9061.11,0x0A,Player ground state,2,on_ground=True,0a01
+amber,amber.mc.example.test,180,2619,9116.25,0x0A,Player ground state,2,on_ground=True,0a01
+amber,amber.mc.example.test,181,2621,9169.11,0x0A,Player ground state,2,on_ground=True,0a01
+amber,amber.mc.example.test,182,2623,9222.45,0x0A,Player ground state,2,on_ground=True,0a01
+amber,amber.mc.example.test,183,2625,9277.89,0x0A,Player ground state,2,on_ground=True,0a01
+amber,amber.mc.example.test,184,2627,9328.68,0x0A,Player ground state,2,on_ground=True,0a01
+amber,amber.mc.example.test,185,2629,9380.81,0x0A,Player ground state,2,on_ground=True,0a01
+amber,amber.mc.example.test,186,2631,9433.3,0x0A,Player ground state,2,on_ground=True,0a01
+amber,amber.mc.example.test,187,2633,9484.64,0x00,Keep-alive,5,keep_alive_id=-1771058550,00966fca8a
+amber,amber.mc.example.test,188,2638,9487.27,0x0A,Player ground state,2,on_ground=True,0a01
+amber,amber.mc.example.test,189,2640,9538.07,0x0A,Player ground state,2,on_ground=True,0a01
+amber,amber.mc.example.test,190,2642,9590.56,0x0A,Player ground state,2,on_ground=True,0a01
+amber,amber.mc.example.test,191,2644,9646.04,0x0A,Player ground state,2,on_ground=True,0a01
+amber,amber.mc.example.test,192,2646,9700.39,0x0A,Player ground state,2,on_ground=True,0a01
+amber,amber.mc.example.test,193,2648,9755.27,0x0A,Player ground state,2,on_ground=True,0a01
+amber,amber.mc.example.test,194,2650,9810.46,0x0A,Player ground state,2,on_ground=True,0a01
+amber,amber.mc.example.test,195,2652,9865.86,0x0A,Player ground state,2,on_ground=True,0a01
+amber,amber.mc.example.test,196,2654,9919.97,0x0A,Player ground state,2,on_ground=True,0a01
+amber,amber.mc.example.test,197,2656,9975.19,0x0A,Player ground state,2,on_ground=True,0a01
+amber,amber.mc.example.test,198,2658,10026.26,0x0A,Player ground state,2,on_ground=True,0a01
+amber,amber.mc.example.test,199,2660,10077.95,0x0A,Player ground state,2,on_ground=True,0a01
+amber,amber.mc.example.test,200,2662,10133.11,0x0A,Player ground state,2,on_ground=True,0a01
+amber,amber.mc.example.test,201,2664,10184.79,0x0A,Player ground state,2,on_ground=True,0a01
+amber,amber.mc.example.test,202,2666,10235.49,0x0A,Player ground state,2,on_ground=True,0a01
+amber,amber.mc.example.test,203,2668,10288.06,0x0A,Player ground state,2,on_ground=True,0a01
+amber,amber.mc.example.test,204,2670,10341.69,0x0A,Player ground state,2,on_ground=True,0a01
+amber,amber.mc.example.test,205,2672,10395.43,0x0A,Player ground state,2,on_ground=True,0a01
+amber,amber.mc.example.test,206,2674,10445.78,0x0A,Player ground state,2,on_ground=True,0a01
+amber,amber.mc.example.test,207,2676,10501.0,0x0A,Player ground state,2,on_ground=True,0a01
+amber,amber.mc.example.test,208,2678,10550.72,0x00,Keep-alive,5,keep_alive_id=426984913,00197345d1
+amber,amber.mc.example.test,209,2683,10552.99,0x0A,Player ground state,2,on_ground=True,0a01
+amber,amber.mc.example.test,210,2685,10608.42,0x0A,Player ground state,2,on_ground=True,0a01
+amber,amber.mc.example.test,211,2687,10663.59,0x0A,Player ground state,2,on_ground=True,0a01
+amber,amber.mc.example.test,212,2689,10714.8,0x0A,Player ground state,2,on_ground=True,0a01
+amber,amber.mc.example.test,213,2691,10769.71,0x0A,Player ground state,2,on_ground=True,0a01
+amber,amber.mc.example.test,214,2693,10824.72,0x0A,Player ground state,2,on_ground=True,0a01
+amber,amber.mc.example.test,215,2695,10875.45,0x0A,Player ground state,2,on_ground=True,0a01
+amber,amber.mc.example.test,216,2697,10923.34,0xFF,Disconnect,19,message='Quitting',ff0008005100750069007400740069006e0067
+cedar,cedar.mc.example.test,1,0,0.03,0x02,Handshake,15,username='Tester',020006005400650073007400650072
+cedar,cedar.mc.example.test,2,15,87.75,0x01,Login request,37,protocol=23 username='Tester' seed=0 level_type='' mode=0 dimension=0 difficulty=0 height=0 players=0,01000000170006005400650073007400650072000000000000000000000000000000000000
+cedar,cedar.mc.example.test,3,52,179.27,0x0D,Position and look,42,x=545.0998402884134 y=4.0 stance=5.620000004768372 z=1486.6781337080724 yaw=39.0 pitch=0.0 on_ground=False,0d408108cc7910ac78401000000000000040167ae14800000040973ab668aec9f2421c00000000000000
+cedar,cedar.mc.example.test,4,94,235.83,0x0D,Position and look,42,x=545.0998402884134 y=4.0 stance=5.620000004768372 z=1486.6781337080724 yaw=39.0 pitch=0.0 on_ground=False,0d408108cc7910ac78401000000000000040167ae14800000040973ab668aec9f2421c00000000000000
+cedar,cedar.mc.example.test,5,136,288.28,0x0A,Player ground state,2,on_ground=True,0a01
+cedar,cedar.mc.example.test,6,138,339.9,0x0A,Player ground state,2,on_ground=True,0a01
+cedar,cedar.mc.example.test,7,140,395.28,0x0A,Player ground state,2,on_ground=True,0a01
+cedar,cedar.mc.example.test,8,142,446.31,0x0A,Player ground state,2,on_ground=True,0a01
+cedar,cedar.mc.example.test,9,144,500.14,0x0A,Player ground state,2,on_ground=True,0a01
+cedar,cedar.mc.example.test,10,146,555.74,0x0A,Player ground state,2,on_ground=True,0a01
+cedar,cedar.mc.example.test,11,148,608.24,0x0A,Player ground state,2,on_ground=True,0a01
+cedar,cedar.mc.example.test,12,150,659.8,0x0A,Player ground state,2,on_ground=True,0a01
+cedar,cedar.mc.example.test,13,152,712.45,0x0A,Player ground state,2,on_ground=True,0a01
+cedar,cedar.mc.example.test,14,154,767.41,0x0A,Player ground state,2,on_ground=True,0a01
+cedar,cedar.mc.example.test,15,156,821.73,0x0A,Player ground state,2,on_ground=True,0a01
+cedar,cedar.mc.example.test,16,158,877.54,0x0A,Player ground state,2,on_ground=True,0a01
+cedar,cedar.mc.example.test,17,160,929.08,0x0A,Player ground state,2,on_ground=True,0a01
+cedar,cedar.mc.example.test,18,162,984.37,0x0A,Player ground state,2,on_ground=True,0a01
+cedar,cedar.mc.example.test,19,164,1037.71,0x0A,Player ground state,2,on_ground=True,0a01
+cedar,cedar.mc.example.test,20,166,1092.16,0x00,Keep-alive,5,keep_alive_id=-1480778370,00a7bd1d7e
+cedar,cedar.mc.example.test,21,171,1094.72,0x0A,Player ground state,2,on_ground=True,0a01
+cedar,cedar.mc.example.test,22,173,1145.2,0x0A,Player ground state,2,on_ground=True,0a01
+cedar,cedar.mc.example.test,23,175,1200.82,0x0A,Player ground state,2,on_ground=True,0a01
+cedar,cedar.mc.example.test,24,177,1256.45,0x0A,Player ground state,2,on_ground=True,0a01
+cedar,cedar.mc.example.test,25,179,1312.08,0x0A,Player ground state,2,on_ground=True,0a01
+cedar,cedar.mc.example.test,26,181,1367.72,0x0A,Player ground state,2,on_ground=True,0a01
+cedar,cedar.mc.example.test,27,183,1423.15,0x0A,Player ground state,2,on_ground=True,0a01
+cedar,cedar.mc.example.test,28,185,1478.86,0x0A,Player ground state,2,on_ground=True,0a01
+cedar,cedar.mc.example.test,29,187,1533.81,0x0A,Player ground state,2,on_ground=True,0a01
+cedar,cedar.mc.example.test,30,189,1589.77,0x0A,Player ground state,2,on_ground=True,0a01
+cedar,cedar.mc.example.test,31,191,1640.59,0x0A,Player ground state,2,on_ground=True,0a01
+cedar,cedar.mc.example.test,32,193,1695.54,0x0A,Player ground state,2,on_ground=True,0a01
+cedar,cedar.mc.example.test,33,195,1748.87,0x0A,Player ground state,2,on_ground=True,0a01
+cedar,cedar.mc.example.test,34,197,1804.02,0x0A,Player ground state,2,on_ground=True,0a01
+cedar,cedar.mc.example.test,35,199,1855.8,0x0A,Player ground state,2,on_ground=True,0a01
+cedar,cedar.mc.example.test,36,201,1909.39,0x0A,Player ground state,2,on_ground=True,0a01
+cedar,cedar.mc.example.test,37,203,1962.63,0x0A,Player ground state,2,on_ground=True,0a01
+cedar,cedar.mc.example.test,38,205,2013.85,0x0A,Player ground state,2,on_ground=True,0a01
+cedar,cedar.mc.example.test,39,207,2069.82,0x0A,Player ground state,2,on_ground=True,0a01
+cedar,cedar.mc.example.test,40,209,2120.58,0x0A,Player ground state,2,on_ground=True,0a01
+cedar,cedar.mc.example.test,41,211,2120.58,0x03,Chat,59,message='Hello from the loopback test',03001c00480065006c006c006f002000660072006f006d00200074006800650020006c006f006f0070006200610063006b00200074006500730074
+cedar,cedar.mc.example.test,42,270,2170.34,0x00,Keep-alive,5,keep_alive_id=-115167105,00f922b07f
+cedar,cedar.mc.example.test,43,275,2172.87,0x0A,Player ground state,2,on_ground=True,0a01
+cedar,cedar.mc.example.test,44,277,2226.23,0x0A,Player ground state,2,on_ground=True,0a01
+cedar,cedar.mc.example.test,45,279,2280.87,0x0A,Player ground state,2,on_ground=True,0a01
+cedar,cedar.mc.example.test,46,281,2333.14,0x0A,Player ground state,2,on_ground=True,0a01
+cedar,cedar.mc.example.test,47,283,2384.49,0x0A,Player ground state,2,on_ground=True,0a01
+cedar,cedar.mc.example.test,48,285,2437.06,0x0A,Player ground state,2,on_ground=True,0a01
+cedar,cedar.mc.example.test,49,287,2490.91,0x0A,Player ground state,2,on_ground=True,0a01
+cedar,cedar.mc.example.test,50,289,2543.14,0x0A,Player ground state,2,on_ground=True,0a01
+cedar,cedar.mc.example.test,51,291,2596.92,0x0A,Player ground state,2,on_ground=True,0a01
+cedar,cedar.mc.example.test,52,293,2651.09,0x0A,Player ground state,2,on_ground=True,0a01
+cedar,cedar.mc.example.test,53,295,2703.99,0x0A,Player ground state,2,on_ground=True,0a01
+cedar,cedar.mc.example.test,54,297,2759.5,0x0A,Player ground state,2,on_ground=True,0a01
+cedar,cedar.mc.example.test,55,299,2814.04,0x0A,Player ground state,2,on_ground=True,0a01
+cedar,cedar.mc.example.test,56,301,2868.02,0x0A,Player ground state,2,on_ground=True,0a01
+cedar,cedar.mc.example.test,57,303,2922.8,0x0A,Player ground state,2,on_ground=True,0a01
+cedar,cedar.mc.example.test,58,305,2977.66,0x0A,Player ground state,2,on_ground=True,0a01
+cedar,cedar.mc.example.test,59,307,3029.51,0x0A,Player ground state,2,on_ground=True,0a01
+cedar,cedar.mc.example.test,60,309,3080.22,0x0A,Player ground state,2,on_ground=True,0a01
+cedar,cedar.mc.example.test,61,311,3135.88,0x0A,Player ground state,2,on_ground=True,0a01
+cedar,cedar.mc.example.test,62,313,3191.01,0x0A,Player ground state,2,on_ground=True,0a01
+cedar,cedar.mc.example.test,63,315,3191.01,0x12,Animation,6,entity=21 animation=1,120000001501
+cedar,cedar.mc.example.test,64,321,3244.08,0x00,Keep-alive,5,keep_alive_id=1074937272,0040123db8
+cedar,cedar.mc.example.test,65,326,3246.22,0x0A,Player ground state,2,on_ground=True,0a01
+cedar,cedar.mc.example.test,66,328,3301.87,0x0A,Player ground state,2,on_ground=True,0a01
+cedar,cedar.mc.example.test,67,330,3356.13,0x0A,Player ground state,2,on_ground=True,0a01
+cedar,cedar.mc.example.test,68,332,3411.67,0x0A,Player ground state,2,on_ground=True,0a01
+cedar,cedar.mc.example.test,69,334,3462.85,0x0A,Player ground state,2,on_ground=True,0a01
+cedar,cedar.mc.example.test,70,336,3518.1,0x0A,Player ground state,2,on_ground=True,0a01
+cedar,cedar.mc.example.test,71,338,3571.29,0x0A,Player ground state,2,on_ground=True,0a01
+cedar,cedar.mc.example.test,72,340,3626.23,0x0A,Player ground state,2,on_ground=True,0a01
+cedar,cedar.mc.example.test,73,342,3677.53,0x0A,Player ground state,2,on_ground=True,0a01
+cedar,cedar.mc.example.test,74,344,3732.85,0x0B,Position,34,x=545.0381722537704 y=4.0 stance=5.620000004768372 z=1486.754298341108 on_ground=True,0b4081084e2d412c78401000000000000040167ae14800000040973b0466c8c9f201
+cedar,cedar.mc.example.test,75,378,3788.88,0x0B,Position,34,x=544.9428334683015 y=4.0 stance=5.620000004768372 z=1486.8720488686115 on_ground=True,0b4081078aec45ff6f401000000000000040167ae14800000040973b7cfa60eccd01
+cedar,cedar.mc.example.test,76,412,3844.39,0x0B,Position,34,x=544.8291104507462 y=4.0 stance=5.620000004768372 z=1487.0125052971316 on_ground=True,0b408106a204a8f5d0401000000000000040167ae14800000040973c0cce3048d401
+cedar,cedar.mc.example.test,77,446,3899.49,0x0B,Position,34,x=544.7053496413058 y=4.0 stance=5.620000004768372 z=1487.165359149047 on_ground=True,0b408105a48e5a4d3b401000000000000040167ae14800000040973ca953e8a50101
+cedar,cedar.mc.example.test,78,480,3954.9,0x0B,Position,34,x=544.5761081968596 y=4.0 stance=5.620000004768372 z=1487.3249819949222 on_ground=True,0b4081049bde9d43c2401000000000000040167ae14800000040973d4cc8147feb01
+cedar,cedar.mc.example.test,79,514,4009.58,0x0B,Position,34,x=544.4438743253527 y=4.0 stance=5.620000004768372 z=1487.488300711929 on_ground=True,0b4081038d0dfb7764401000000000000040167ae14800000040973df4051a116501
+cedar,cedar.mc.example.test,80,548,4062.92,0x0B,Position,34,x=544.3100065884807 y=4.0 stance=5.620000004768372 z=1487.6536373748079 on_ground=True,0b4081027ae4bbf88e401000000000000040167ae14800000040973e9d531db0f901
+cedar,cedar.mc.example.test,81,582,4117.38,0x0D,Position and look,42,x=544.1713460505226 y=4.0 stance=5.620000004768372 z=1487.8167448381382 yaw=42.0 pitch=0.0 on_ground=True,0d4081015eeaad9a59401000000000000040167ae14800000040973f4458c243ec422800000000000001
+cedar,cedar.mc.example.test,82,624,4171.65,0x0D,Position and look,42,x=544.0263409311303 y=4.0 stance=5.620000004768372 z=1487.975097980334 yaw=45.0 pitch=0.0 on_ground=True,0d40810035f23bee02401000000000000040167ae14800000040973fe68015bfb9423400000000000001
+cedar,cedar.mc.example.test,83,666,4222.7,0x0D,Position and look,42,x=543.874340780123 y=4.0 stance=5.620000004768372 z=1488.127134532346 yaw=48.0 pitch=0.0 on_ground=True,0d4080fefea6610180401000000000000040167ae148000000409740822f8e0a79424000000000000001
+cedar,cedar.mc.example.test,84,708,4271.72,0x00,Keep-alive,5,keep_alive_id=15368130,0000ea7fc2
+cedar,cedar.mc.example.test,85,713,4273.9,0x0D,Position and look,42,x=543.715189963308 y=4.0 stance=5.620000004768372 z=1488.2718218355985 yaw=51.0 pitch=0.0 on_ground=True,0d4080fdb8b583f6af401000000000000040167ae14800000040974116587698f0424c00000000000001
+cedar,cedar.mc.example.test,86,755,4325.48,0x0D,Position and look,42,x=543.5490121579159 y=4.0 stance=5.620000004768372 z=1488.408427105353 yaw=54.0 pitch=0.0 on_ground=True,0d4080fc64607c7ad7401000000000000040167ae148000000409741a23ab7112a425800000000000001
+cedar,cedar.mc.example.test,87,797,4376.68,0x0D,Position and look,42,x=543.3760920910478 y=4.0 stance=5.620000004768372 z=1488.5363924117216 yaw=57.0 pitch=0.0 on_ground=True,0d4080fb023c91faad401000000000000040167ae14800000040974225440d68ab426400000000000001
+cedar,cedar.mc.example.test,88,839,4428.89,0x0D,Position and look,42,x=543.1968103728142 y=4.0 stance=5.620000004768372 z=1488.6552668998556 yaw=60.0 pitch=0.0 on_ground=True,0d4080f99311511601401000000000000040167ae1480000004097429efe494420427000000000000001
+cedar,cedar.mc.example.test,89,881,4483.99,0x0D,Position and look,42,x=543.0116073266282 y=4.0 stance=5.620000004768372 z=1488.7646701397912 yaw=63.0 pitch=0.0 on_ground=True,0d4080f817c5950219401000000000000040167ae1480000004097430f05b06a86427c00000000000001
+cedar,cedar.mc.example.test,90,923,4537.19,0x0D,Position and look,42,x=542.9104864516653 y=4.0 stance=5.620000004768372 z=1488.8244043157342 yaw=66.0 pitch=0.0 on_ground=True,0d4080f748ad1eead4401000000000000040167ae1480000004097434c30a51b0a428400000000000001
+cedar,cedar.mc.example.test,91,965,4591.51,0x0D,Position and look,42,x=542.8552744475224 y=4.0 stance=5.620000004768372 z=1488.8570191795875 yaw=69.0 pitch=0.0 on_ground=True,0d4080f6d79a2129b5401000000000000040167ae1480000004097436d966f917e428a00000000000001
+cedar,cedar.mc.example.test,92,1007,4644.9,0x0D,Position and look,42,x=542.8251286897589 y=4.0 stance=5.620000004768372 z=1488.8748268973197 yaw=72.0 pitch=0.0 on_ground=True,0d4080f699dd120c0c401000000000000040167ae1480000004097437fd29f4699429000000000000001
+cedar,cedar.mc.example.test,93,1049,4700.13,0x0D,Position and look,42,x=542.8086691041083 y=4.0 stance=5.620000004768372 z=1488.8845499123308 yaw=75.0 pitch=0.0 on_ground=True,0d4080f6782781db72401000000000000040167ae14800000040974389c773c490429600000000000001
+cedar,cedar.mc.example.test,94,1091,4753.84,0x0D,Position and look,42,x=542.7996821692991 y=4.0 stance=5.620000004768372 z=1488.8898586791436 yaw=78.0 pitch=0.0 on_ground=True,0d4080f665bfc3e2ac401000000000000040167ae1480000004097438f371d13ef429c00000000000001
+cedar,cedar.mc.example.test,95,1133,4807.04,0x0B,Position,34,x=542.7947753023234 y=4.0 stance=5.620000004768372 z=1488.89275726616 on_ground=True,0b4080f65bb327592e401000000000000040167ae148000000409743922ef5f5b201
+cedar,cedar.mc.example.test,96,1167,4862.3,0x0B,Position,34,x=542.7920961526435 y=4.0 stance=5.620000004768372 z=1488.894339894855 on_ground=True,0b4080f6563681f721401000000000000040167ae14800000040974393cdd65fa401
+cedar,cedar.mc.example.test,97,1201,4912.33,0x0B,Position,34,x=542.7906333367483 y=4.0 stance=5.620000004768372 z=1488.8952040102226 on_ground=True,0b4080f653379223b1401000000000000040167ae14800000040974394b05c2c9e01
+cedar,cedar.mc.example.test,98,1235,5021.2,0x0B,Position,34,x=542.7898346391768 y=4.0 stance=5.620000004768372 z=1488.8956758172683 on_ground=True,0b4080f65194d2c419401000000000000040167ae148000000409743952c0a9bf101
+cedar,cedar.mc.example.test,99,1269,5033.31,0x0B,Position,34,x=542.789398550252 y=4.0 stance=5.620000004768372 z=1488.895933423945 on_ground=True,0b4080f650b02fe6bd401000000000000040167ae148000000409743956f924cf301
+cedar,cedar.mc.example.test,100,1303,5087.38,0x0B,Position,34,x=542.7891604456715 y=4.0 stance=5.620000004768372 z=1488.896074077207 on_ground=True,0b4080f650335a0ba6401000000000000040167ae148000000409743959471619701
+cedar,cedar.mc.example.test,101,1337,5140.21,0x0B,Position,34,x=542.7890304405555 y=4.0 stance=5.620000004768372 z=1488.8961508738969 on_ground=True,0b4080f64fef310de0401000000000000040167ae14800000040974395a8931ead01
+cedar,cedar.mc.example.test,102,1371,5193.71,0x0B,Position,34,x=542.7889594577539 y=4.0 stance=5.620000004768372 z=1488.8961928048946 on_ground=True,0b4080f64fc9f9e762401000000000000040167ae14800000040974395b3910fbb01
+cedar,cedar.mc.example.test,103,1405,5244.96,0x0B,Position,34,x=542.7889207011397 y=4.0 stance=5.620000004768372 z=1488.8962156992218 on_ground=True,0b4080f64fb5a81442401000000000000040167ae14800000040974395b991794701
+cedar,cedar.mc.example.test,104,1439,5295.78,0x00,Keep-alive,5,keep_alive_id=766880261,002db5aa05
+cedar,cedar.mc.example.test,105,1444,5295.78,0x0B,Position,34,x=542.7888995400259 y=4.0 stance=5.620000004768372 z=1488.896228199526 on_ground=True,0b4080f64faa8fe1ed401000000000000040167ae14800000040974395bcd85ade01
+cedar,cedar.mc.example.test,106,1478,5352.5,0x0B,Position,34,x=542.7888879860565 y=4.0 stance=5.620000004768372 z=1488.8962350246927 on_ground=True,0b4080f64fa481228f401000000000000040167ae14800000040974395bea2625701
+cedar,cedar.mc.example.test,107,1512,5403.96,0x0B,Position,34,x=542.7888816775884 y=4.0 stance=5.620000004768372 z=1488.8962387512343 on_ground=True,0b4080f64fa1326d3f401000000000000040167ae14800000040974395bf9c77d601
+cedar,cedar.mc.example.test,108,1546,5457.4,0x0B,Position,34,x=542.7888782331644 y=4.0 stance=5.620000004768372 z=1488.8962407859262 on_ground=True,0b4080f64f9f641fbd401000000000000040167ae14800000040974395c025039401
+cedar,cedar.mc.example.test,109,1580,5508.33,0x0B,Position,34,x=542.7888763525086 y=4.0 stance=5.620000004768372 z=1488.896241896868 on_ground=True,0b4080f64f9e67b4e6401000000000000040167ae14800000040974395c06f916a01
+cedar,cedar.mc.example.test,110,1614,5559.97,0x0B,Position,34,x=542.7888753256705 y=4.0 stance=5.620000004768372 z=1488.8962425034424 on_ground=True,0b4080f64f9ddde302401000000000000040167ae14800000040974395c098464801
+cedar,cedar.mc.example.test,111,1648,5614.74,0x0B,Position,34,x=542.7888747650168 y=4.0 stance=5.620000004768372 z=1488.896242834632 on_ground=True,0b4080f64f9d92a318401000000000000040167ae14800000040974395c0ae801301
+cedar,cedar.mc.example.test,112,1682,5669.91,0x0B,Position,34,x=542.7888744588998 y=4.0 stance=5.620000004768372 z=1488.8962430154616 on_ground=True,0b4080f64f9d698cff401000000000000040167ae14800000040974395c0baa2b401
+cedar,cedar.mc.example.test,113,1716,5724.99,0x0B,Position,34,x=542.78887429176 y=4.0 stance=5.620000004768372 z=1488.8962431141945 on_ground=True,0b4080f64f9d531e1d401000000000000040167ae14800000040974395c0c142ec01
+cedar,cedar.mc.example.test,114,1750,5778.46,0x0B,Position,34,x=542.7888742005016 y=4.0 stance=5.620000004768372 z=1488.8962431681027 on_ground=True,0b4080f64f9d46de80401000000000000040167ae14800000040974395c0c4e10f01
+cedar,cedar.mc.example.test,115,1784,5828.77,0x0B,Position,34,x=542.7888741506745 y=4.0 stance=5.620000004768372 z=1488.8962431975367 on_ground=True,0b4080f64f9d402e74401000000000000040167ae14800000040974395c0c6dabb01
+cedar,cedar.mc.example.test,116,1818,5883.87,0x0B,Position,34,x=542.7888741234689 y=4.0 stance=5.620000004768372 z=1488.8962432136077 on_ground=True,0b4080f64f9d3c87ad401000000000000040167ae14800000040974395c0c7eed401
+cedar,cedar.mc.example.test,117,1852,5937.76,0x0B,Position,34,x=542.7888741086147 y=4.0 stance=5.620000004768372 z=1488.8962432223825 on_ground=True,0b4080f64f9d3a894a401000000000000040167ae14800000040974395c0c8859401
+cedar,cedar.mc.example.test,118,1886,5993.1,0x0B,Position,34,x=542.7888741005042 y=4.0 stance=5.620000004768372 z=1488.8962432271735 on_ground=True,0b4080f64f9d39729e401000000000000040167ae14800000040974395c0c8d7e301
+cedar,cedar.mc.example.test,119,1920,6047.92,0x0B,Position,34,x=542.7888740960759 y=4.0 stance=5.620000004768372 z=1488.8962432297894 on_ground=True,0b4080f64f9d38da76401000000000000040167ae14800000040974395c0c904d401
+cedar,cedar.mc.example.test,120,1954,6103.55,0x0B,Position,34,x=542.788874093658 y=4.0 stance=5.620000004768372 z=1488.8962432312178 on_ground=True,0b4080f64f9d388762401000000000000040167ae14800000040974395c0c91d5e01
+cedar,cedar.mc.example.test,121,1988,6158.79,0x0B,Position,34,x=542.7888740923379 y=4.0 stance=5.620000004768372 z=1488.8962432319977 on_ground=True,0b4080f64f9d385a06401000000000000040167ae14800000040974395c0c92ac401
+cedar,cedar.mc.example.test,122,2022,6210.87,0x0B,Position,34,x=542.7888740916171 y=4.0 stance=5.620000004768372 z=1488.8962432324236 on_ground=True,0b4080f64f9d384142401000000000000040167ae14800000040974395c0c9321501
+cedar,cedar.mc.example.test,123,2056,6263.42,0x0B,Position,34,x=542.7888740912235 y=4.0 stance=5.620000004768372 z=1488.896243232656 on_ground=True,0b4080f64f9d3833bc401000000000000040167ae14800000040974395c0c9361301
+cedar,cedar.mc.example.test,124,2090,6316.21,0x0B,Position,34,x=542.7888740910087 y=4.0 stance=5.620000004768372 z=1488.8962432327828 on_ground=True,0b4080f64f9d382c5a401000000000000040167ae14800000040974395c0c9384101
+cedar,cedar.mc.example.test,125,2124,6368.19,0x00,Keep-alive,5,keep_alive_id=308805398,001267ff16
+cedar,cedar.mc.example.test,126,2129,6370.9,0x0B,Position,34,x=542.7888740908913 y=4.0 stance=5.620000004768372 z=1488.8962432328522 on_ground=True,0b4080f64f9d382852401000000000000040167ae14800000040974395c0c9397201
+cedar,cedar.mc.example.test,127,2163,6425.65,0x0B,Position,34,x=542.7888740908273 y=4.0 stance=5.620000004768372 z=1488.89624323289 on_ground=True,0b4080f64f9d38261f401000000000000040167ae14800000040974395c0c93a1801
+cedar,cedar.mc.example.test,128,2197,6480.82,0x0B,Position,34,x=542.7888740907923 y=4.0 stance=5.620000004768372 z=1488.8962432329106 on_ground=True,0b4080f64f9d3824eb401000000000000040167ae14800000040974395c0c93a7301
+cedar,cedar.mc.example.test,129,2231,6533.75,0x0B,Position,34,x=542.7888740907732 y=4.0 stance=5.620000004768372 z=1488.896243232922 on_ground=True,0b4080f64f9d382443401000000000000040167ae14800000040974395c0c93aa501
+cedar,cedar.mc.example.test,130,2265,6588.68,0x0B,Position,34,x=542.7888740907628 y=4.0 stance=5.620000004768372 z=1488.896243232928 on_ground=True,0b4080f64f9d3823e7401000000000000040167ae14800000040974395c0c93ac001
+cedar,cedar.mc.example.test,131,2299,6639.5,0x0B,Position,34,x=542.7888740907571 y=4.0 stance=5.620000004768372 z=1488.8962432329315 on_ground=True,0b4080f64f9d3823b5401000000000000040167ae14800000040974395c0c93acf01
+cedar,cedar.mc.example.test,132,2333,6690.55,0x0B,Position,34,x=542.788874090754 y=4.0 stance=5.620000004768372 z=1488.8962432329333 on_ground=True,0b4080f64f9d38239a401000000000000040167ae14800000040974395c0c93ad701
+cedar,cedar.mc.example.test,133,2367,6742.21,0x0B,Position,34,x=542.7888740907523 y=4.0 stance=5.620000004768372 z=1488.8962432329342 on_ground=True,0b4080f64f9d38238b401000000000000040167ae14800000040974395c0c93adb01
+cedar,cedar.mc.example.test,134,2401,6796.97,0x0B,Position,34,x=542.7888740907514 y=4.0 stance=5.620000004768372 z=1488.8962432329347 on_ground=True,0b4080f64f9d382383401000000000000040167ae14800000040974395c0c93add01
+cedar,cedar.mc.example.test,135,2435,6852.57,0x0B,Position,34,x=542.7888740907509 y=4.0 stance=5.620000004768372 z=1488.896243232935 on_ground=True,0b4080f64f9d38237f401000000000000040167ae14800000040974395c0c93ade01
+cedar,cedar.mc.example.test,136,2469,6904.13,0x0B,Position,34,x=542.7888740907507 y=4.0 stance=5.620000004768372 z=1488.8962432329351 on_ground=True,0b4080f64f9d38237d401000000000000040167ae14800000040974395c0c93adf01
+cedar,cedar.mc.example.test,137,2503,6954.58,0x0B,Position,34,x=542.7888740907506 y=4.0 stance=5.620000004768372 z=1488.8962432329351 on_ground=True,0b4080f64f9d38237c401000000000000040167ae14800000040974395c0c93adf01
+cedar,cedar.mc.example.test,138,2537,7007.46,0x0B,Position,34,x=542.7888740907505 y=4.0 stance=5.620000004768372 z=1488.8962432329351 on_ground=True,0b4080f64f9d38237b401000000000000040167ae14800000040974395c0c93adf01
+cedar,cedar.mc.example.test,139,2571,7061.98,0x0A,Player ground state,2,on_ground=True,0a01
+cedar,cedar.mc.example.test,140,2573,7114.32,0x0A,Player ground state,2,on_ground=True,0a01
+cedar,cedar.mc.example.test,141,2575,7166.07,0x0A,Player ground state,2,on_ground=True,0a01
+cedar,cedar.mc.example.test,142,2577,7220.78,0x0A,Player ground state,2,on_ground=True,0a01
+cedar,cedar.mc.example.test,143,2579,7271.84,0x0A,Player ground state,2,on_ground=True,0a01
+cedar,cedar.mc.example.test,144,2581,7323.16,0x0A,Player ground state,2,on_ground=True,0a01
+cedar,cedar.mc.example.test,145,2583,7374.5,0x0A,Player ground state,2,on_ground=True,0a01
+cedar,cedar.mc.example.test,146,2585,7427.24,0x00,Keep-alive,5,keep_alive_id=-51100915,00fcf4430d
+cedar,cedar.mc.example.test,147,2590,7429.76,0x0A,Player ground state,2,on_ground=True,0a01
+cedar,cedar.mc.example.test,148,2592,7484.82,0x0A,Player ground state,2,on_ground=True,0a01
+cedar,cedar.mc.example.test,149,2594,7535.59,0x0A,Player ground state,2,on_ground=True,0a01
+cedar,cedar.mc.example.test,150,2596,7590.33,0x0A,Player ground state,2,on_ground=True,0a01
+cedar,cedar.mc.example.test,151,2598,7643.17,0x0A,Player ground state,2,on_ground=True,0a01
+cedar,cedar.mc.example.test,152,2600,7698.58,0x0A,Player ground state,2,on_ground=True,0a01
+cedar,cedar.mc.example.test,153,2602,7753.59,0x0A,Player ground state,2,on_ground=True,0a01
+cedar,cedar.mc.example.test,154,2604,7805.6,0x0A,Player ground state,2,on_ground=True,0a01
+cedar,cedar.mc.example.test,155,2606,7855.83,0x0A,Player ground state,2,on_ground=True,0a01
+cedar,cedar.mc.example.test,156,2608,7907.02,0x0A,Player ground state,2,on_ground=True,0a01
+cedar,cedar.mc.example.test,157,2610,7962.23,0x0A,Player ground state,2,on_ground=True,0a01
+cedar,cedar.mc.example.test,158,2612,8012.97,0x0A,Player ground state,2,on_ground=True,0a01
+cedar,cedar.mc.example.test,159,2614,8066.22,0x0A,Player ground state,2,on_ground=True,0a01
+cedar,cedar.mc.example.test,160,2616,8119.76,0x0A,Player ground state,2,on_ground=True,0a01
+cedar,cedar.mc.example.test,161,2618,8174.93,0x0A,Player ground state,2,on_ground=True,0a01
+cedar,cedar.mc.example.test,162,2620,8228.68,0x0A,Player ground state,2,on_ground=True,0a01
+cedar,cedar.mc.example.test,163,2622,8281.59,0x0A,Player ground state,2,on_ground=True,0a01
+cedar,cedar.mc.example.test,164,2624,8336.79,0x0A,Player ground state,2,on_ground=True,0a01
+cedar,cedar.mc.example.test,165,2626,8392.09,0x0A,Player ground state,2,on_ground=True,0a01
+cedar,cedar.mc.example.test,166,2628,8444.7,0x00,Keep-alive,5,keep_alive_id=1726886790,0066ee3386
+cedar,cedar.mc.example.test,167,2633,8447.27,0x0A,Player ground state,2,on_ground=True,0a01
+cedar,cedar.mc.example.test,168,2635,8499.92,0x0A,Player ground state,2,on_ground=True,0a01
+cedar,cedar.mc.example.test,169,2637,8552.4,0x0A,Player ground state,2,on_ground=True,0a01
+cedar,cedar.mc.example.test,170,2639,8604.13,0x0A,Player ground state,2,on_ground=True,0a01
+cedar,cedar.mc.example.test,171,2641,8659.39,0x0A,Player ground state,2,on_ground=True,0a01
+cedar,cedar.mc.example.test,172,2643,8710.29,0x0A,Player ground state,2,on_ground=True,0a01
+cedar,cedar.mc.example.test,173,2645,8764.75,0x0A,Player ground state,2,on_ground=True,0a01
+cedar,cedar.mc.example.test,174,2647,8819.97,0x0A,Player ground state,2,on_ground=True,0a01
+cedar,cedar.mc.example.test,175,2649,8871.56,0x0A,Player ground state,2,on_ground=True,0a01
+cedar,cedar.mc.example.test,176,2651,8924.34,0x0A,Player ground state,2,on_ground=True,0a01
+cedar,cedar.mc.example.test,177,2653,8977.74,0x0A,Player ground state,2,on_ground=True,0a01
+cedar,cedar.mc.example.test,178,2655,9033.04,0x0A,Player ground state,2,on_ground=True,0a01
+cedar,cedar.mc.example.test,179,2657,9084.82,0x0A,Player ground state,2,on_ground=True,0a01
+cedar,cedar.mc.example.test,180,2659,9137.48,0x0A,Player ground state,2,on_ground=True,0a01
+cedar,cedar.mc.example.test,181,2661,9189.54,0x0A,Player ground state,2,on_ground=True,0a01
+cedar,cedar.mc.example.test,182,2663,9239.9,0x0A,Player ground state,2,on_ground=True,0a01
+cedar,cedar.mc.example.test,183,2665,9295.35,0x0A,Player ground state,2,on_ground=True,0a01
+cedar,cedar.mc.example.test,184,2667,9350.85,0x0A,Player ground state,2,on_ground=True,0a01
+cedar,cedar.mc.example.test,185,2669,9405.59,0x0A,Player ground state,2,on_ground=True,0a01
+cedar,cedar.mc.example.test,186,2671,9456.69,0x0A,Player ground state,2,on_ground=True,0a01
+cedar,cedar.mc.example.test,187,2673,9509.12,0x00,Keep-alive,5,keep_alive_id=1828537372,006cfd441c
+cedar,cedar.mc.example.test,188,2678,9511.74,0x0A,Player ground state,2,on_ground=True,0a01
+cedar,cedar.mc.example.test,189,2680,9566.52,0x0A,Player ground state,2,on_ground=True,0a01
+cedar,cedar.mc.example.test,190,2682,9621.69,0x0A,Player ground state,2,on_ground=True,0a01
+cedar,cedar.mc.example.test,191,2684,9673.72,0x0A,Player ground state,2,on_ground=True,0a01
+cedar,cedar.mc.example.test,192,2686,9728.91,0x0A,Player ground state,2,on_ground=True,0a01
+cedar,cedar.mc.example.test,193,2688,9783.97,0x0A,Player ground state,2,on_ground=True,0a01
+cedar,cedar.mc.example.test,194,2690,9839.88,0x0A,Player ground state,2,on_ground=True,0a01
+cedar,cedar.mc.example.test,195,2692,9894.78,0x0A,Player ground state,2,on_ground=True,0a01
+cedar,cedar.mc.example.test,196,2694,9945.99,0x0A,Player ground state,2,on_ground=True,0a01
+cedar,cedar.mc.example.test,197,2696,10001.45,0x0A,Player ground state,2,on_ground=True,0a01
+cedar,cedar.mc.example.test,198,2698,10053.78,0x0A,Player ground state,2,on_ground=True,0a01
+cedar,cedar.mc.example.test,199,2700,10105.75,0x0A,Player ground state,2,on_ground=True,0a01
+cedar,cedar.mc.example.test,200,2702,10157.95,0x0A,Player ground state,2,on_ground=True,0a01
+cedar,cedar.mc.example.test,201,2704,10213.06,0x0A,Player ground state,2,on_ground=True,0a01
+cedar,cedar.mc.example.test,202,2706,10267.51,0x0A,Player ground state,2,on_ground=True,0a01
+cedar,cedar.mc.example.test,203,2708,10320.41,0x0A,Player ground state,2,on_ground=True,0a01
+cedar,cedar.mc.example.test,204,2710,10372.01,0x0A,Player ground state,2,on_ground=True,0a01
+cedar,cedar.mc.example.test,205,2712,10427.35,0x0A,Player ground state,2,on_ground=True,0a01
+cedar,cedar.mc.example.test,206,2714,10482.4,0x0A,Player ground state,2,on_ground=True,0a01
+cedar,cedar.mc.example.test,207,2716,10537.38,0x0A,Player ground state,2,on_ground=True,0a01
+cedar,cedar.mc.example.test,208,2718,10590.04,0x00,Keep-alive,5,keep_alive_id=1307327447,004dec3bd7
+cedar,cedar.mc.example.test,209,2723,10592.54,0x0A,Player ground state,2,on_ground=True,0a01
+cedar,cedar.mc.example.test,210,2725,10647.74,0x0A,Player ground state,2,on_ground=True,0a01
+cedar,cedar.mc.example.test,211,2727,10699.3,0x0A,Player ground state,2,on_ground=True,0a01
+cedar,cedar.mc.example.test,212,2729,10752.82,0x0A,Player ground state,2,on_ground=True,0a01
+cedar,cedar.mc.example.test,213,2731,10804.02,0x0A,Player ground state,2,on_ground=True,0a01
+cedar,cedar.mc.example.test,214,2733,10855.5,0x0A,Player ground state,2,on_ground=True,0a01
+cedar,cedar.mc.example.test,215,2735,10910.44,0x0A,Player ground state,2,on_ground=True,0a01
+cedar,cedar.mc.example.test,216,2737,10958.31,0xFF,Disconnect,19,message='Quitting',ff0008005100750069007400740069006e0067
+willow,willow.example.invalid,1,0,0.03,0x02,Handshake,15,username='Tester',020006005400650073007400650072
+willow,willow.example.invalid,2,15,39.38,0x01,Login request,37,protocol=23 username='Tester' seed=0 level_type='' mode=0 dimension=0 difficulty=0 height=0 players=0,01000000170006005400650073007400650072000000000000000000000000000000000000
+willow,willow.example.invalid,3,52,132.06,0x0D,Position and look,42,x=542.7888740907505 y=4.0 stance=5.620000004768372 z=1488.8962432329351 yaw=78.0 pitch=0.0 on_ground=False,0d4080f64f9d38237b401000000000000040167ae14800000040974395c0c93adf429c00000000000000
+willow,willow.example.invalid,4,94,185.54,0x0D,Position and look,42,x=542.7888740907505 y=4.0 stance=5.620000004768372 z=1488.8962432329351 yaw=78.0 pitch=0.0 on_ground=False,0d4080f64f9d38237b401000000000000040167ae14800000040974395c0c93adf429c00000000000000
+willow,willow.example.invalid,5,136,242.33,0x0A,Player ground state,2,on_ground=True,0a01
+willow,willow.example.invalid,6,138,295.54,0x0A,Player ground state,2,on_ground=True,0a01
+willow,willow.example.invalid,7,140,351.76,0x0A,Player ground state,2,on_ground=True,0a01
+willow,willow.example.invalid,8,142,407.62,0x0A,Player ground state,2,on_ground=True,0a01
+willow,willow.example.invalid,9,144,462.54,0x0A,Player ground state,2,on_ground=True,0a01
+willow,willow.example.invalid,10,146,518.2,0x0A,Player ground state,2,on_ground=True,0a01
+willow,willow.example.invalid,11,148,568.46,0x0A,Player ground state,2,on_ground=True,0a01
+willow,willow.example.invalid,12,150,623.53,0x0A,Player ground state,2,on_ground=True,0a01
+willow,willow.example.invalid,13,152,675.73,0x0A,Player ground state,2,on_ground=True,0a01
+willow,willow.example.invalid,14,154,731.27,0x0A,Player ground state,2,on_ground=True,0a01
+willow,willow.example.invalid,15,156,782.94,0x0A,Player ground state,2,on_ground=True,0a01
+willow,willow.example.invalid,16,158,835.6,0x0A,Player ground state,2,on_ground=True,0a01
+willow,willow.example.invalid,17,160,891.18,0x0A,Player ground state,2,on_ground=True,0a01
+willow,willow.example.invalid,18,162,946.02,0x0A,Player ground state,2,on_ground=True,0a01
+willow,willow.example.invalid,19,164,997.52,0x0A,Player ground state,2,on_ground=True,0a01
+willow,willow.example.invalid,20,166,1051.22,0x0A,Player ground state,2,on_ground=True,0a01
+willow,willow.example.invalid,21,168,1103.17,0x00,Keep-alive,5,keep_alive_id=1659820745,0062eedac9
+willow,willow.example.invalid,22,173,1105.7,0x0A,Player ground state,2,on_ground=True,0a01
+willow,willow.example.invalid,23,175,1159.8,0x0A,Player ground state,2,on_ground=True,0a01
+willow,willow.example.invalid,24,177,1212.47,0x0A,Player ground state,2,on_ground=True,0a01
+willow,willow.example.invalid,25,179,1263.88,0x0A,Player ground state,2,on_ground=True,0a01
+willow,willow.example.invalid,26,181,1317.13,0x0A,Player ground state,2,on_ground=True,0a01
+willow,willow.example.invalid,27,183,1368.32,0x0A,Player ground state,2,on_ground=True,0a01
+willow,willow.example.invalid,28,185,1422.66,0x0A,Player ground state,2,on_ground=True,0a01
+willow,willow.example.invalid,29,187,1472.92,0x0A,Player ground state,2,on_ground=True,0a01
+willow,willow.example.invalid,30,189,1525.05,0x0A,Player ground state,2,on_ground=True,0a01
+willow,willow.example.invalid,31,191,1579.19,0x0A,Player ground state,2,on_ground=True,0a01
+willow,willow.example.invalid,32,193,1634.91,0x0A,Player ground state,2,on_ground=True,0a01
+willow,willow.example.invalid,33,195,1686.86,0x0A,Player ground state,2,on_ground=True,0a01
+willow,willow.example.invalid,34,197,1741.6,0x0A,Player ground state,2,on_ground=True,0a01
+willow,willow.example.invalid,35,199,1796.5,0x0A,Player ground state,2,on_ground=True,0a01
+willow,willow.example.invalid,36,201,1852.2,0x0A,Player ground state,2,on_ground=True,0a01
+willow,willow.example.invalid,37,203,1904.47,0x0A,Player ground state,2,on_ground=True,0a01
+willow,willow.example.invalid,38,205,1959.42,0x0A,Player ground state,2,on_ground=True,0a01
+willow,willow.example.invalid,39,207,2013.81,0x0A,Player ground state,2,on_ground=True,0a01
+willow,willow.example.invalid,40,209,2066.41,0x0A,Player ground state,2,on_ground=True,0a01
+willow,willow.example.invalid,41,211,2066.41,0x03,Chat,59,message='Hello from the loopback test',03001c00480065006c006c006f002000660072006f006d00200074006800650020006c006f006f0070006200610063006b00200074006500730074
+willow,willow.example.invalid,42,270,2120.61,0x0A,Player ground state,2,on_ground=True,0a01
+willow,willow.example.invalid,43,272,2174.67,0x00,Keep-alive,5,keep_alive_id=-510087178,00e198aff6
+willow,willow.example.invalid,44,277,2177.35,0x0A,Player ground state,2,on_ground=True,0a01
+willow,willow.example.invalid,45,279,2229.91,0x0A,Player ground state,2,on_ground=True,0a01
+willow,willow.example.invalid,46,281,2286.12,0x0A,Player ground state,2,on_ground=True,0a01
+willow,willow.example.invalid,47,283,2338.18,0x0A,Player ground state,2,on_ground=True,0a01
+willow,willow.example.invalid,48,285,2391.0,0x0A,Player ground state,2,on_ground=True,0a01
+willow,willow.example.invalid,49,287,2443.41,0x0A,Player ground state,2,on_ground=True,0a01
+willow,willow.example.invalid,50,289,2497.14,0x0A,Player ground state,2,on_ground=True,0a01
+willow,willow.example.invalid,51,291,2550.77,0x0A,Player ground state,2,on_ground=True,0a01
+willow,willow.example.invalid,52,293,2606.18,0x0A,Player ground state,2,on_ground=True,0a01
+willow,willow.example.invalid,53,295,2661.99,0x0A,Player ground state,2,on_ground=True,0a01
+willow,willow.example.invalid,54,297,2711.42,0x0A,Player ground state,2,on_ground=True,0a01
+willow,willow.example.invalid,55,299,2768.96,0x0A,Player ground state,2,on_ground=True,0a01
+willow,willow.example.invalid,56,301,2824.33,0x0A,Player ground state,2,on_ground=True,0a01
+willow,willow.example.invalid,57,303,2879.34,0x0A,Player ground state,2,on_ground=True,0a01
+willow,willow.example.invalid,58,305,2932.85,0x0A,Player ground state,2,on_ground=True,0a01
+willow,willow.example.invalid,59,307,2987.14,0x0A,Player ground state,2,on_ground=True,0a01
+willow,willow.example.invalid,60,309,3038.47,0x0A,Player ground state,2,on_ground=True,0a01
+willow,willow.example.invalid,61,311,3089.27,0x0A,Player ground state,2,on_ground=True,0a01
+willow,willow.example.invalid,62,313,3140.44,0x0A,Player ground state,2,on_ground=True,0a01
+willow,willow.example.invalid,63,315,3140.44,0x12,Animation,6,entity=22 animation=1,120000001601
+willow,willow.example.invalid,64,321,3193.45,0x00,Keep-alive,5,keep_alive_id=-261552593,00f069062f
+willow,willow.example.invalid,65,326,3196.08,0x0A,Player ground state,2,on_ground=True,0a01
+willow,willow.example.invalid,66,328,3249.78,0x0A,Player ground state,2,on_ground=True,0a01
+willow,willow.example.invalid,67,330,3305.11,0x0A,Player ground state,2,on_ground=True,0a01
+willow,willow.example.invalid,68,332,3356.76,0x0A,Player ground state,2,on_ground=True,0a01
+willow,willow.example.invalid,69,334,3408.62,0x0A,Player ground state,2,on_ground=True,0a01
+willow,willow.example.invalid,70,336,3462.57,0x0A,Player ground state,2,on_ground=True,0a01
+willow,willow.example.invalid,71,338,3514.51,0x0A,Player ground state,2,on_ground=True,0a01
+willow,willow.example.invalid,72,340,3569.01,0x0A,Player ground state,2,on_ground=True,0a01
+willow,willow.example.invalid,73,342,3624.42,0x0A,Player ground state,2,on_ground=True,0a01
+willow,willow.example.invalid,74,344,3679.64,0x0B,Position,34,x=542.6930165524676 y=4.0 stance=5.620000004768372 z=1488.9166228656466 on_ground=True,0b4080f58b4c43237b401000000000000040167ae148000000409743aa9f2f3adf01
+willow,willow.example.invalid,75,378,3734.55,0x0B,Position,34,x=542.544820792203 y=4.0 stance=5.620000004768372 z=1488.9481297791108 on_ground=True,0b4080f45bcb00e58b401000000000000040167ae148000000409743cae288669401
+willow,willow.example.invalid,76,412,3788.87,0x0B,Position,34,x=542.3680483594172 y=4.0 stance=5.620000004768372 z=1488.9857121885718 on_ground=True,0b4080f2f1c3569859401000000000000040167ae148000000409743f15e8934bd01
+willow,willow.example.invalid,77,446,3844.17,0x0B,Position,34,x=542.1756730616225 y=4.0 stance=5.620000004768372 z=1489.0266118192324 on_ground=True,0b4080f167c74733a8401000000000000040167ae1480000004097441b4020f52901
+willow,willow.example.invalid,78,480,3893.58,0x0B,Position,34,x=541.9747785985435 y=4.0 stance=5.620000004768372 z=1489.0693226528783 on_ground=True,0b4080efcc58b8ccae401000000000000040167ae14800000040974446fc847bf001
+willow,willow.example.invalid,79,514,3947.7,0x0B,Position,34,x=541.7692326706788 y=4.0 stance=5.620000004768372 z=1489.1130224034691 on_ground=True,0b4080ee2763755ca4401000000000000040167ae14800000040974473bc251a7601
+willow,willow.example.invalid,80,548,3999.9,0x0B,Position,34,x=541.5611470427463 y=4.0 stance=5.620000004768372 z=1489.1572621027744 on_ground=True,0b4080ec7d3aa926bd401000000000000040167ae148000000409744a10951114401
+willow,willow.example.invalid,81,582,4050.41,0x0D,Position and look,42,x=541.3507397054518 y=4.0 stance=5.620000004768372 z=1489.196753125185 yaw=81.0 pitch=0.0 on_ground=True,0d4080eace509e6298401000000000000040167ae148000000409744c979a6b83942a200000000000001
+willow,willow.example.invalid,82,624,4102.46,0x0D,Position and look,42,x=541.13839487025 y=4.0 stance=5.620000004768372 z=1489.228565866959 yaw=84.0 pitch=0.0 on_ground=True,0d4080e91b6ec50d43401000000000000040167ae148000000409744ea0d2bae4842a800000000000001
+willow,willow.example.invalid,83,666,4154.52,0x0D,Position and look,42,x=540.924589323076 y=4.0 stance=5.620000004768372 z=1489.2510726807002 yaw=87.0 pitch=0.0 on_ground=True,0d4080e7658f1646bd401000000000000040167ae148000000409745011932621b42ae00000000000001
+willow,willow.example.invalid,84,708,4207.13,0x0D,Position and look,42,x=540.7098514907733 y=4.0 stance=5.620000004768372 z=1489.2633614024303 yaw=90.0 pitch=0.0 on_ground=True,0d4080e5adc69e4f1b401000000000000040167ae1480000004097450dae9c89de42b400000000000001
+willow,willow.example.invalid,85,750,4255.34,0x00,Keep-alive,5,keep_alive_id=1740750613,0067c1bf15
+willow,willow.example.invalid,86,755,4257.85,0x0D,Position and look,42,x=540.4947388678416 y=4.0 stance=5.620000004768372 z=1489.2649433731683 yaw=93.0 pitch=0.0 on_ground=True,0d4080e3f539a6cb85401000000000000040167ae1480000004097450f4d50cc3342ba00000000000001
+willow,willow.example.invalid,87,797,4312.29,0x0D,Position and look,42,x=540.2798239703574 y=4.0 stance=5.620000004768372 z=1489.2555658331491 yaw=96.0 pitch=0.0 on_ground=True,0d4080e23d14598a93401000000000000040167ae14800000040974505b30cbd6742c000000000000001
+willow,willow.example.invalid,88,839,4367.23,0x0D,Position and look,42,x=540.0656863911408 y=4.0 stance=5.620000004768372 z=1489.2351188325492 yaw=99.0 pitch=0.0 on_ground=True,0d4080e08686962df0401000000000000040167ae148000000409744f0c2fdc1e442c600000000000001
+willow,willow.example.invalid,89,881,4421.89,0x0D,Position and look,42,x=539.8529077615226 y=4.0 stance=5.620000004768372 z=1489.2035843265046 yaw=102.0 pitch=0.0 on_ground=True,0d4080ded2c14df1f4401000000000000040167ae148000000409744d07868e14342cc00000000000001
+willow,willow.example.invalid,90,923,4473.9,0x0D,Position and look,42,x=539.7367306162568 y=4.0 stance=5.620000004768372 z=1489.1863664842044 yaw=105.0 pitch=0.0 on_ground=True,0d4080dde4d3057647401000000000000040167ae148000000409744bed6db0aea42d200000000000001
+willow,willow.example.invalid,91,965,4526.57,0x0D,Position and look,42,x=539.6732978875738 y=4.0 stance=5.620000004768372 z=1489.1769655412165 yaw=108.0 pitch=0.0 on_ground=True,0d4080dd62ea00bcc3401000000000000040167ae148000000409744b53674702d42d800000000000001
+willow,willow.example.invalid,92,1007,4579.01,0x0D,Position and look,42,x=539.6386636136899 y=4.0 stance=5.620000004768372 z=1489.171832625749 yaw=111.0 pitch=0.0 on_ground=True,0d4080dd1bfbab2f8c401000000000000040167ae148000000409744aff4e44fe942de00000000000001
+willow,willow.example.invalid,93,1049,4634.1,0x0D,Position and look,42,x=539.6197532979529 y=4.0 stance=5.620000004768372 z=1489.1690300535781 yaw=114.0 pitch=0.0 on_ground=True,0d4080dcf54137925e401000000000000040167ae148000000409744ad1636e0a342e400000000000001
+willow,willow.example.invalid,94,1091,4686.39,0x0D,Position and look,42,x=539.6094282643612 y=4.0 stance=5.620000004768372 z=1489.167499848995 yaw=117.0 pitch=0.0 on_ground=True,0d4080dce01bed0584401000000000000040167ae148000000409744ab8514961342ea00000000000001
+willow,willow.example.invalid,95,1133,4738.85,0x0B,Position,34,x=539.6037907953653 y=4.0 stance=5.620000004768372 z=1489.1666643571957 on_ground=True,0b4080dcd49044bdc2401000000000000040167ae148000000409744aaaa0fae4201
+willow,willow.example.invalid,96,1167,4794.44,0x0B,Position,34,x=539.600712736936 y=4.0 stance=5.620000004768372 z=1489.1662081786203 on_ground=True,0b4080dcce427abb72401000000000000040167ae148000000409744aa327a0e0201
+willow,willow.example.invalid,97,1201,4845.18,0x0B,Position,34,x=539.5990321168384 y=4.0 stance=5.620000004768372 z=1489.165959105089 on_ground=True,0b4080dccad159b899401000000000000040167ae148000000409744a9f12f035301
+willow,willow.example.invalid,98,1235,4898.8,0x0B,Position,34,x=539.5981144981586 y=4.0 stance=5.620000004768372 z=1489.1658231109252 on_ground=True,0b4080dcc8f04106d6401000000000000040167ae148000000409744a9cd88996101
+willow,willow.example.invalid,99,1269,4949.81,0x0B,Position,34,x=539.5976134783011 y=4.0 stance=5.620000004768372 z=1489.1657488581031 on_ground=True,0b4080dcc7e993479e401000000000000040167ae148000000409744a9ba11939c01
+willow,willow.example.invalid,100,1303,5005.24,0x0B,Position,34,x=539.5973399214272 y=4.0 stance=5.620000004768372 z=1489.1657083160576 on_ground=True,0b4080dcc75a271900401000000000000040167ae148000000409744a9af70d89201
+willow,willow.example.invalid,101,1337,5057.37,0x0B,Position,34,x=539.5971905593567 y=4.0 stance=5.620000004768372 z=1489.1656861800982 on_ground=True,0b4080dcc70bd80f56401000000000000040167ae148000000409744a9a9a353af01
+willow,willow.example.invalid,102,1371,5112.61,0x0B,Position,34,x=539.5971090076567 y=4.0 stance=5.620000004768372 z=1489.165674093863 on_ground=True,0b4080dcc6e1166043401000000000000040167ae148000000409744a9a6783bbe01
+willow,willow.example.invalid,103,1405,5163.26,0x0B,Position,34,x=539.5970644804233 y=4.0 stance=5.620000004768372 z=1489.1656674947776 on_ground=True,0b4080dcc6c9be082c401000000000000040167ae148000000409744a9a4bd605201
+willow,willow.example.invalid,104,1439,5218.02,0x0B,Position,34,x=539.5970401685511 y=4.0 stance=5.620000004768372 z=1489.1656638916766 on_ground=True,0b4080dcc6bcfef29a401000000000000040167ae148000000409744a9a3cb938401
+willow,willow.example.invalid,105,1473,5269.19,0x00,Keep-alive,5,keep_alive_id=1700756135,00655f7aa7
+willow,willow.example.invalid,106,1478,5271.58,0x0B,Position,34,x=539.5970268942673 y=4.0 stance=5.620000004768372 z=1489.1656619243831 on_ground=True,0b4080dcc6b6094daf401000000000000040167ae148000000409744a9a3478dac01
+willow,willow.example.invalid,107,1512,5325.43,0x0B,Position,34,x=539.5970196465075 y=4.0 stance=5.620000004768372 z=1489.1656608502408 on_ground=True,0b4080dcc6b23c868e401000000000000040167ae148000000409744a9a2ff780c01
+willow,willow.example.invalid,108,1546,5376.64,0x0B,Position,34,x=539.5970156892303 y=4.0 stance=5.620000004768372 z=1489.165660263759 on_ground=True,0b4080dcc6b029638b401000000000000040167ae148000000409744a9a2d81c5e01
+willow,willow.example.invalid,109,1580,5427.55,0x0B,Position,34,x=539.5970135285567 y=4.0 stance=5.620000004768372 z=1489.16565994354 on_ground=True,0b4080dcc6af07635d401000000000000040167ae148000000409744a9a2c29f0c01
+willow,willow.example.invalid,110,1614,5477.83,0x0B,Position,34,x=539.5970123488287 y=4.0 stance=5.620000004768372 z=1489.1656597687004 on_ground=True,0b4080dcc6ae690c38401000000000000040167ae148000000409744a9a2b6e35301
+willow,willow.example.invalid,111,1648,5529.41,0x0B,Position,34,x=539.5970117046971 y=4.0 stance=5.620000004768372 z=1489.165659673238 on_ground=True,0b4080dcc6ae129807401000000000000040167ae148000000409744a9a2b07b4b01
+willow,willow.example.invalid,112,1682,5580.5,0x0B,Position,34,x=539.5970113530012 y=4.0 stance=5.620000004768372 z=1489.1656596211155 on_ground=True,0b4080dcc6ade363d9401000000000000040167ae148000000409744a9a2acfbd601
+willow,willow.example.invalid,113,1716,5633.7,0x0B,Position,34,x=539.5970111609753 y=4.0 stance=5.620000004768372 z=1489.1656595926565 on_ground=True,0b4080dcc6adc99de3401000000000000040167ae148000000409744a9a2ab12ea01
+willow,willow.example.invalid,114,1750,5688.7,0x0B,Position,34,x=539.5970110561291 y=4.0 stance=5.620000004768372 z=1489.165659577118 on_ground=True,0b4080dcc6adbb8b66401000000000000040167ae148000000409744a9a2aa07f701
+willow,willow.example.invalid,115,1784,5744.16,0x0B,Position,34,x=539.5970109988831 y=4.0 stance=5.620000004768372 z=1489.165659568634 on_ground=True,0b4080dcc6adb3dc71401000000000000040167ae148000000409744a9a2a9763601
+willow,willow.example.invalid,116,1818,5796.52,0x0B,Position,34,x=539.5970109676267 y=4.0 stance=5.620000004768372 z=1489.1656595640018 on_ground=True,0b4080dcc6adafaa7b401000000000000040167ae148000000409744a9a2a926a101
+willow,willow.example.invalid,117,1852,5848.13,0x0B,Position,34,x=539.5970109505607 y=4.0 stance=5.620000004768372 z=1489.1656595614725 on_ground=True,0b4080dcc6adad6019401000000000000040167ae148000000409744a9a2a8fb2d01
+willow,willow.example.invalid,118,1886,5902.81,0x0B,Position,34,x=539.5970109412427 y=4.0 stance=5.620000004768372 z=1489.1656595600914 on_ground=True,0b4080dcc6adac1fef401000000000000040167ae148000000409744a9a2a8e37301
+willow,willow.example.invalid,119,1920,5958.39,0x0B,Position,34,x=539.5970109361551 y=4.0 stance=5.620000004768372 z=1489.1656595593374 on_ground=True,0b4080dcc6adab7120401000000000000040167ae148000000409744a9a2a8d67f01
+willow,willow.example.invalid,120,1954,6012.43,0x0B,Position,34,x=539.5970109333773 y=4.0 stance=5.620000004768372 z=1489.1656595589257 on_ground=True,0b4080dcc6adab11ae401000000000000040167ae148000000409744a9a2a8cf6c01
+willow,willow.example.invalid,121,1988,6063.99,0x0B,Position,34,x=539.5970109318606 y=4.0 stance=5.620000004768372 z=1489.1656595587008 on_ground=True,0b4080dcc6adaadd91401000000000000040167ae148000000409744a9a2a8cb8f01
+willow,willow.example.invalid,122,2022,6115.47,0x0B,Position,34,x=539.5970109310325 y=4.0 stance=5.620000004768372 z=1489.165659558578 on_ground=True,0b4080dcc6adaac11d401000000000000040167ae148000000409744a9a2a8c97301
+willow,willow.example.invalid,123,2056,6170.16,0x0B,Position,34,x=539.5970109305804 y=4.0 stance=5.620000004768372 z=1489.165659558511 on_ground=True,0b4080dcc6adaab194401000000000000040167ae148000000409744a9a2a8c84c01
+willow,willow.example.invalid,124,2090,6224.93,0x0B,Position,34,x=539.5970109303335 y=4.0 stance=5.620000004768372 z=1489.1656595584743 on_ground=True,0b4080dcc6adaaa918401000000000000040167ae148000000409744a9a2a8c7ab01
+willow,willow.example.invalid,125,2124,6277.89,0x0B,Position,34,x=539.5970109301986 y=4.0 stance=5.620000004768372 z=1489.1656595584543 on_ground=True,0b4080dcc6adaaa476401000000000000040167ae148000000409744a9a2a8c75301
+willow,willow.example.invalid,126,2158,6325.9,0x00,Keep-alive,5,keep_alive_id=671279956,002802eb54
+willow,willow.example.invalid,127,2163,6328.28,0x0B,Position,34,x=539.5970109301251 y=4.0 stance=5.620000004768372 z=1489.1656595584434 on_ground=True,0b4080dcc6adaaa1ef401000000000000040167ae148000000409744a9a2a8c72301
+willow,willow.example.invalid,128,2197,6381.05,0x0B,Position,34,x=539.5970109300849 y=4.0 stance=5.620000004768372 z=1489.1656595584375 on_ground=True,0b4080dcc6adaaa08e401000000000000040167ae148000000409744a9a2a8c70901
+willow,willow.example.invalid,129,2231,6436.28,0x0B,Position,34,x=539.597010930063 y=4.0 stance=5.620000004768372 z=1489.1656595584343 on_ground=True,0b4080dcc6adaa9fcd401000000000000040167ae148000000409744a9a2a8c6fb01
+willow,willow.example.invalid,130,2265,6488.84,0x0B,Position,34,x=539.597010930051 y=4.0 stance=5.620000004768372 z=1489.1656595584325 on_ground=True,0b4080dcc6adaa9f64401000000000000040167ae148000000409744a9a2a8c6f301
+willow,willow.example.invalid,131,2299,6540.73,0x0B,Position,34,x=539.5970109300445 y=4.0 stance=5.620000004768372 z=1489.1656595584316 on_ground=True,0b4080dcc6adaa9f2a401000000000000040167ae148000000409744a9a2a8c6ef01
+willow,willow.example.invalid,132,2333,6594.04,0x0B,Position,34,x=539.5970109300409 y=4.0 stance=5.620000004768372 z=1489.1656595584311 on_ground=True,0b4080dcc6adaa9f0b401000000000000040167ae148000000409744a9a2a8c6ed01
+willow,willow.example.invalid,133,2367,6645.77,0x0B,Position,34,x=539.597010930039 y=4.0 stance=5.620000004768372 z=1489.165659558431 on_ground=True,0b4080dcc6adaa9efa401000000000000040167ae148000000409744a9a2a8c6ec01
+willow,willow.example.invalid,134,2401,6701.16,0x0B,Position,34,x=539.597010930038 y=4.0 stance=5.620000004768372 z=1489.1656595584307 on_ground=True,0b4080dcc6adaa9ef1401000000000000040167ae148000000409744a9a2a8c6eb01
+willow,willow.example.invalid,135,2435,6751.53,0x0B,Position,34,x=539.5970109300374 y=4.0 stance=5.620000004768372 z=1489.1656595584307 on_ground=True,0b4080dcc6adaa9eec401000000000000040167ae148000000409744a9a2a8c6eb01
+willow,willow.example.invalid,136,2469,6805.96,0x0B,Position,34,x=539.5970109300371 y=4.0 stance=5.620000004768372 z=1489.1656595584307 on_ground=True,0b4080dcc6adaa9ee9401000000000000040167ae148000000409744a9a2a8c6eb01
+willow,willow.example.invalid,137,2503,6859.38,0x0B,Position,34,x=539.5970109300368 y=4.0 stance=5.620000004768372 z=1489.1656595584307 on_ground=True,0b4080dcc6adaa9ee7401000000000000040167ae148000000409744a9a2a8c6eb01
+willow,willow.example.invalid,138,2537,6912.06,0x0B,Position,34,x=539.5970109300367 y=4.0 stance=5.620000004768372 z=1489.1656595584307 on_ground=True,0b4080dcc6adaa9ee6401000000000000040167ae148000000409744a9a2a8c6eb01
+willow,willow.example.invalid,139,2571,6962.05,0x0A,Player ground state,2,on_ground=True,0a01
+willow,willow.example.invalid,140,2573,7015.13,0x0A,Player ground state,2,on_ground=True,0a01
+willow,willow.example.invalid,141,2575,7067.16,0x0A,Player ground state,2,on_ground=True,0a01
+willow,willow.example.invalid,142,2577,7120.64,0x0A,Player ground state,2,on_ground=True,0a01
+willow,willow.example.invalid,143,2579,7175.94,0x0A,Player ground state,2,on_ground=True,0a01
+willow,willow.example.invalid,144,2581,7230.83,0x0A,Player ground state,2,on_ground=True,0a01
+willow,willow.example.invalid,145,2583,7285.98,0x0A,Player ground state,2,on_ground=True,0a01
+willow,willow.example.invalid,146,2585,7336.33,0x0A,Player ground state,2,on_ground=True,0a01
+willow,willow.example.invalid,147,2587,7389.17,0x00,Keep-alive,5,keep_alive_id=911283484,003651151c
+willow,willow.example.invalid,148,2592,7391.39,0x0A,Player ground state,2,on_ground=True,0a01
+willow,willow.example.invalid,149,2594,7445.54,0x0A,Player ground state,2,on_ground=True,0a01
+willow,willow.example.invalid,150,2596,7498.17,0x0A,Player ground state,2,on_ground=True,0a01
+willow,willow.example.invalid,151,2598,7553.33,0x0A,Player ground state,2,on_ground=True,0a01
+willow,willow.example.invalid,152,2600,7608.55,0x0A,Player ground state,2,on_ground=True,0a01
+willow,willow.example.invalid,153,2602,7659.96,0x0A,Player ground state,2,on_ground=True,0a01
+willow,willow.example.invalid,154,2604,7713.37,0x0A,Player ground state,2,on_ground=True,0a01
+willow,willow.example.invalid,155,2606,7770.93,0x0A,Player ground state,2,on_ground=True,0a01
+willow,willow.example.invalid,156,2608,7825.94,0x0A,Player ground state,2,on_ground=True,0a01
+willow,willow.example.invalid,157,2610,7878.9,0x0A,Player ground state,2,on_ground=True,0a01
+willow,willow.example.invalid,158,2612,7933.92,0x0A,Player ground state,2,on_ground=True,0a01
+willow,willow.example.invalid,159,2614,7985.0,0x0A,Player ground state,2,on_ground=True,0a01
+willow,willow.example.invalid,160,2616,8040.21,0x0A,Player ground state,2,on_ground=True,0a01
+willow,willow.example.invalid,161,2618,8092.04,0x0A,Player ground state,2,on_ground=True,0a01
+willow,willow.example.invalid,162,2620,8145.49,0x0A,Player ground state,2,on_ground=True,0a01
+willow,willow.example.invalid,163,2622,8199.1,0x0A,Player ground state,2,on_ground=True,0a01
+willow,willow.example.invalid,164,2624,8250.21,0x0A,Player ground state,2,on_ground=True,0a01
+willow,willow.example.invalid,165,2626,8302.8,0x0A,Player ground state,2,on_ground=True,0a01
+willow,willow.example.invalid,166,2628,8355.59,0x0A,Player ground state,2,on_ground=True,0a01
+willow,willow.example.invalid,167,2630,8410.99,0x0A,Player ground state,2,on_ground=True,0a01
+willow,willow.example.invalid,168,2632,8462.29,0x00,Keep-alive,5,keep_alive_id=-156265733,00f6af92fb
+willow,willow.example.invalid,169,2637,8464.56,0x0A,Player ground state,2,on_ground=True,0a01
+willow,willow.example.invalid,170,2639,8519.83,0x0A,Player ground state,2,on_ground=True,0a01
+willow,willow.example.invalid,171,2641,8568.49,0x0A,Player ground state,2,on_ground=True,0a01
+willow,willow.example.invalid,172,2643,8626.08,0x0A,Player ground state,2,on_ground=True,0a01
+willow,willow.example.invalid,173,2645,8676.81,0x0A,Player ground state,2,on_ground=True,0a01
+willow,willow.example.invalid,174,2647,8730.11,0x0A,Player ground state,2,on_ground=True,0a01
+willow,willow.example.invalid,175,2649,8783.0,0x0A,Player ground state,2,on_ground=True,0a01
+willow,willow.example.invalid,176,2651,8834.49,0x0A,Player ground state,2,on_ground=True,0a01
+willow,willow.example.invalid,177,2653,8884.97,0x0A,Player ground state,2,on_ground=True,0a01
+willow,willow.example.invalid,178,2655,8942.41,0x0A,Player ground state,2,on_ground=True,0a01
+willow,willow.example.invalid,179,2657,8996.97,0x0A,Player ground state,2,on_ground=True,0a01
+willow,willow.example.invalid,180,2659,9049.96,0x0A,Player ground state,2,on_ground=True,0a01
+willow,willow.example.invalid,181,2661,9101.44,0x0A,Player ground state,2,on_ground=True,0a01
+willow,willow.example.invalid,182,2663,9155.22,0x0A,Player ground state,2,on_ground=True,0a01
+willow,willow.example.invalid,183,2665,9210.55,0x0A,Player ground state,2,on_ground=True,0a01
+willow,willow.example.invalid,184,2667,9264.89,0x0A,Player ground state,2,on_ground=True,0a01
+willow,willow.example.invalid,185,2669,9315.33,0x0A,Player ground state,2,on_ground=True,0a01
+willow,willow.example.invalid,186,2671,9370.25,0x0A,Player ground state,2,on_ground=True,0a01
+willow,willow.example.invalid,187,2673,9421.51,0x0A,Player ground state,2,on_ground=True,0a01
+willow,willow.example.invalid,188,2675,9473.95,0x00,Keep-alive,5,keep_alive_id=136544614,0008238166
+willow,willow.example.invalid,189,2680,9476.23,0x0A,Player ground state,2,on_ground=True,0a01
+willow,willow.example.invalid,190,2682,9529.38,0x0A,Player ground state,2,on_ground=True,0a01
+willow,willow.example.invalid,191,2684,9581.74,0x0A,Player ground state,2,on_ground=True,0a01
+willow,willow.example.invalid,192,2686,9634.95,0x0A,Player ground state,2,on_ground=True,0a01
+willow,willow.example.invalid,193,2688,9685.49,0x0A,Player ground state,2,on_ground=True,0a01
+willow,willow.example.invalid,194,2690,9737.66,0x0A,Player ground state,2,on_ground=True,0a01
+willow,willow.example.invalid,195,2692,9789.03,0x0A,Player ground state,2,on_ground=True,0a01
+willow,willow.example.invalid,196,2694,9844.29,0x0A,Player ground state,2,on_ground=True,0a01
+willow,willow.example.invalid,197,2696,9896.11,0x0A,Player ground state,2,on_ground=True,0a01
+willow,willow.example.invalid,198,2698,9949.37,0x0A,Player ground state,2,on_ground=True,0a01
+willow,willow.example.invalid,199,2700,10002.97,0x0A,Player ground state,2,on_ground=True,0a01
+willow,willow.example.invalid,200,2702,10058.21,0x0A,Player ground state,2,on_ground=True,0a01
+willow,willow.example.invalid,201,2704,10112.29,0x0A,Player ground state,2,on_ground=True,0a01
+willow,willow.example.invalid,202,2706,10163.15,0x0A,Player ground state,2,on_ground=True,0a01
+willow,willow.example.invalid,203,2708,10218.19,0x0A,Player ground state,2,on_ground=True,0a01
+willow,willow.example.invalid,204,2710,10272.55,0x0A,Player ground state,2,on_ground=True,0a01
+willow,willow.example.invalid,205,2712,10326.39,0x0A,Player ground state,2,on_ground=True,0a01
+willow,willow.example.invalid,206,2714,10381.08,0x0A,Player ground state,2,on_ground=True,0a01
+willow,willow.example.invalid,207,2716,10436.46,0x0A,Player ground state,2,on_ground=True,0a01
+willow,willow.example.invalid,208,2718,10486.96,0x0A,Player ground state,2,on_ground=True,0a01
+willow,willow.example.invalid,209,2720,10537.84,0x00,Keep-alive,5,keep_alive_id=650988157,0026cd4a7d
+willow,willow.example.invalid,210,2725,10540.14,0x0A,Player ground state,2,on_ground=True,0a01
+willow,willow.example.invalid,211,2727,10591.41,0x0A,Player ground state,2,on_ground=True,0a01
+willow,willow.example.invalid,212,2729,10645.33,0x0A,Player ground state,2,on_ground=True,0a01
+willow,willow.example.invalid,213,2731,10699.84,0x0A,Player ground state,2,on_ground=True,0a01
+willow,willow.example.invalid,214,2733,10750.19,0x0A,Player ground state,2,on_ground=True,0a01
+willow,willow.example.invalid,215,2735,10803.3,0x0A,Player ground state,2,on_ground=True,0a01
+willow,willow.example.invalid,216,2737,10856.36,0xFF,Disconnect,19,message='Quitting',ff0008005100750069007400740069006e0067
+literal,127.0.0.1,1,0,0.09,0x02,Handshake,15,username='Tester',020006005400650073007400650072
+literal,127.0.0.1,2,15,39.59,0x01,Login request,37,protocol=23 username='Tester' seed=0 level_type='' mode=0 dimension=0 difficulty=0 height=0 players=0,01000000170006005400650073007400650072000000000000000000000000000000000000
+literal,127.0.0.1,3,52,130.52,0x0D,Position and look,42,x=539.5970109300367 y=4.0 stance=5.620000004768372 z=1489.1656595584307 yaw=117.0 pitch=0.0 on_ground=False,0d4080dcc6adaa9ee6401000000000000040167ae148000000409744a9a2a8c6eb42ea00000000000000
+literal,127.0.0.1,4,94,184.2,0x0D,Position and look,42,x=539.5970109300367 y=4.0 stance=5.620000004768372 z=1489.1656595584307 yaw=117.0 pitch=0.0 on_ground=False,0d4080dcc6adaa9ee6401000000000000040167ae148000000409744a9a2a8c6eb42ea00000000000000
+literal,127.0.0.1,5,136,238.94,0x0A,Player ground state,2,on_ground=True,0a01
+literal,127.0.0.1,6,138,291.88,0x0A,Player ground state,2,on_ground=True,0a01
+literal,127.0.0.1,7,140,345.48,0x0A,Player ground state,2,on_ground=True,0a01
+literal,127.0.0.1,8,142,397.05,0x0A,Player ground state,2,on_ground=True,0a01
+literal,127.0.0.1,9,144,448.21,0x0A,Player ground state,2,on_ground=True,0a01
+literal,127.0.0.1,10,146,500.38,0x0A,Player ground state,2,on_ground=True,0a01
+literal,127.0.0.1,11,148,554.44,0x0A,Player ground state,2,on_ground=True,0a01
+literal,127.0.0.1,12,150,610.73,0x0A,Player ground state,2,on_ground=True,0a01
+literal,127.0.0.1,13,152,661.57,0x0A,Player ground state,2,on_ground=True,0a01
+literal,127.0.0.1,14,154,715.87,0x0A,Player ground state,2,on_ground=True,0a01
+literal,127.0.0.1,15,156,771.16,0x0A,Player ground state,2,on_ground=True,0a01
+literal,127.0.0.1,16,158,822.39,0x0A,Player ground state,2,on_ground=True,0a01
+literal,127.0.0.1,17,160,874.41,0x0A,Player ground state,2,on_ground=True,0a01
+literal,127.0.0.1,18,162,925.5,0x0A,Player ground state,2,on_ground=True,0a01
+literal,127.0.0.1,19,164,981.31,0x0A,Player ground state,2,on_ground=True,0a01
+literal,127.0.0.1,20,166,1033.11,0x0A,Player ground state,2,on_ground=True,0a01
+literal,127.0.0.1,21,168,1086.28,0x00,Keep-alive,5,keep_alive_id=230041950,000db6295e
+literal,127.0.0.1,22,173,1088.77,0x0A,Player ground state,2,on_ground=True,0a01
+literal,127.0.0.1,23,175,1144.42,0x0A,Player ground state,2,on_ground=True,0a01
+literal,127.0.0.1,24,177,1199.81,0x0A,Player ground state,2,on_ground=True,0a01
+literal,127.0.0.1,25,179,1255.92,0x0A,Player ground state,2,on_ground=True,0a01
+literal,127.0.0.1,26,181,1310.22,0x0A,Player ground state,2,on_ground=True,0a01
+literal,127.0.0.1,27,183,1363.33,0x0A,Player ground state,2,on_ground=True,0a01
+literal,127.0.0.1,28,185,1419.03,0x0A,Player ground state,2,on_ground=True,0a01
+literal,127.0.0.1,29,187,1469.51,0x0A,Player ground state,2,on_ground=True,0a01
+literal,127.0.0.1,30,189,1524.98,0x0A,Player ground state,2,on_ground=True,0a01
+literal,127.0.0.1,31,191,1580.79,0x0A,Player ground state,2,on_ground=True,0a01
+literal,127.0.0.1,32,193,1631.77,0x0A,Player ground state,2,on_ground=True,0a01
+literal,127.0.0.1,33,195,1682.34,0x0A,Player ground state,2,on_ground=True,0a01
+literal,127.0.0.1,34,197,1734.1,0x0A,Player ground state,2,on_ground=True,0a01
+literal,127.0.0.1,35,199,1789.92,0x0A,Player ground state,2,on_ground=True,0a01
+literal,127.0.0.1,36,201,1845.56,0x0A,Player ground state,2,on_ground=True,0a01
+literal,127.0.0.1,37,203,1901.33,0x0A,Player ground state,2,on_ground=True,0a01
+literal,127.0.0.1,38,205,1956.95,0x0A,Player ground state,2,on_ground=True,0a01
+literal,127.0.0.1,39,207,2011.34,0x0A,Player ground state,2,on_ground=True,0a01
+literal,127.0.0.1,40,209,2063.28,0x0A,Player ground state,2,on_ground=True,0a01
+literal,127.0.0.1,41,211,2063.28,0x03,Chat,59,message='Hello from the loopback test',03001c00480065006c006c006f002000660072006f006d00200074006800650020006c006f006f0070006200610063006b00200074006500730074
+literal,127.0.0.1,42,270,2117.03,0x00,Keep-alive,5,keep_alive_id=1939025891,0073932fe3
+literal,127.0.0.1,43,275,2119.21,0x0A,Player ground state,2,on_ground=True,0a01
+literal,127.0.0.1,44,277,2174.53,0x0A,Player ground state,2,on_ground=True,0a01
+literal,127.0.0.1,45,279,2229.22,0x0A,Player ground state,2,on_ground=True,0a01
+literal,127.0.0.1,46,281,2284.83,0x0A,Player ground state,2,on_ground=True,0a01
+literal,127.0.0.1,47,283,2335.37,0x0A,Player ground state,2,on_ground=True,0a01
+literal,127.0.0.1,48,285,2390.55,0x0A,Player ground state,2,on_ground=True,0a01
+literal,127.0.0.1,49,287,2445.02,0x0A,Player ground state,2,on_ground=True,0a01
+literal,127.0.0.1,50,289,2500.63,0x0A,Player ground state,2,on_ground=True,0a01
+literal,127.0.0.1,51,291,2553.39,0x0A,Player ground state,2,on_ground=True,0a01
+literal,127.0.0.1,52,293,2606.99,0x0A,Player ground state,2,on_ground=True,0a01
+literal,127.0.0.1,53,295,2662.32,0x0A,Player ground state,2,on_ground=True,0a01
+literal,127.0.0.1,54,297,2714.1,0x0A,Player ground state,2,on_ground=True,0a01
+literal,127.0.0.1,55,299,2766.63,0x0A,Player ground state,2,on_ground=True,0a01
+literal,127.0.0.1,56,301,2821.94,0x0A,Player ground state,2,on_ground=True,0a01
+literal,127.0.0.1,57,303,2877.33,0x0A,Player ground state,2,on_ground=True,0a01
+literal,127.0.0.1,58,305,2932.1,0x0A,Player ground state,2,on_ground=True,0a01
+literal,127.0.0.1,59,307,2983.18,0x0A,Player ground state,2,on_ground=True,0a01
+literal,127.0.0.1,60,309,3038.52,0x0A,Player ground state,2,on_ground=True,0a01
+literal,127.0.0.1,61,311,3093.49,0x0A,Player ground state,2,on_ground=True,0a01
+literal,127.0.0.1,62,313,3144.04,0x0A,Player ground state,2,on_ground=True,0a01
+literal,127.0.0.1,63,315,3144.04,0x12,Animation,6,entity=23 animation=1,120000001701
+literal,127.0.0.1,64,321,3196.35,0x00,Keep-alive,5,keep_alive_id=-925311356,00c8d8de84
+literal,127.0.0.1,65,326,3198.93,0x0A,Player ground state,2,on_ground=True,0a01
+literal,127.0.0.1,66,328,3254.26,0x0A,Player ground state,2,on_ground=True,0a01
+literal,127.0.0.1,67,330,3305.21,0x0A,Player ground state,2,on_ground=True,0a01
+literal,127.0.0.1,68,332,3360.43,0x0A,Player ground state,2,on_ground=True,0a01
+literal,127.0.0.1,69,334,3415.03,0x0A,Player ground state,2,on_ground=True,0a01
+literal,127.0.0.1,70,336,3467.9,0x0A,Player ground state,2,on_ground=True,0a01
+literal,127.0.0.1,71,338,3523.09,0x0A,Player ground state,2,on_ground=True,0a01
+literal,127.0.0.1,72,340,3574.67,0x0A,Player ground state,2,on_ground=True,0a01
+literal,127.0.0.1,73,342,3625.44,0x0A,Player ground state,2,on_ground=True,0a01
+literal,127.0.0.1,74,344,3679.25,0x0B,Position,34,x=539.5096914441935 y=4.0 stance=5.620000004768372 z=1489.1211701672826 on_ground=True,0b4080dc13d91b9ee6401000000000000040167ae1480000004097447c140846eb01
+literal,127.0.0.1,75,378,3735.23,0x0B,Position,34,x=539.3746955135423 y=4.0 stance=5.620000004768372 z=1489.0523895657461 on_ground=True,0b4080daff605c84fa401000000000000040167ae14800000040974435a59c3e2001
+literal,127.0.0.1,76,412,3786.25,0x0B,Position,34,x=539.2136682410021 y=4.0 stance=5.620000004768372 z=1488.9703459617972 on_ground=True,0b4080d9b597b1da62401000000000000040167ae148000000409743e1a25f2ee601
+literal,127.0.0.1,77,446,3836.87,0x0B,Position,34,x=539.0384278541397 y=4.0 stance=5.620000004768372 z=1488.8810607576897 on_ground=True,0b4080d84eb3434649401000000000000040167ae1480000004097438634ca904401
+literal,127.0.0.1,78,480,3892.11,0x0B,Position,34,x=538.8554271059561 y=4.0 stance=5.620000004768372 z=1488.7878216394365 on_ground=True,0b4080d6d7ea2aa18c401000000000000040167ae14800000040974326bab741d801
+literal,127.0.0.1,79,514,3947.72,0x0B,Position,34,x=538.6681891999989 y=4.0 stance=5.620000004768372 z=1488.692423683809 on_ground=True,0b4080d55873944c49401000000000000040167ae148000000409742c50ab6d3be01
+literal,127.0.0.1,80,548,4002.17,0x0B,Position,34,x=538.4786378056285 y=4.0 stance=5.620000004768372 z=1488.5958470028384 on_ground=True,0b4080d3d4400ece6e401000000000000040167ae1480000004097426225b77a7101
+literal,127.0.0.1,81,582,4052.62,0x0D,Position and look,42,x=538.2902706876582 y=4.0 stance=5.620000004768372 z=1488.4941188459215 yaw=120.0 pitch=0.0 on_ground=True,0d4080d252797033d6401000000000000040167ae148000000409741f9fa4a6e4842f000000000000001
+literal,127.0.0.1,82,624,4107.38,0x0D,Position and look,42,x=538.1052301361664 y=4.0 stance=5.620000004768372 z=1488.3852043243633 yaw=123.0 pitch=0.0 on_ground=True,0d4080d0d782e5cb1b401000000000000040167ae1480000004097418a73009dac42f600000000000001
+literal,127.0.0.1,83,666,4161.97,0x0D,Position and look,42,x=537.9249110131185 y=4.0 stance=5.620000004768372 z=1488.2681386027252 yaw=126.0 pitch=0.0 on_ground=True,0d4080cf6637bec86f401000000000000040167ae1480000004097411292ed060042fc00000000000001
+literal,127.0.0.1,84,708,4214.16,0x0D,Position and look,42,x=537.750292127463 y=4.0 stance=5.620000004768372 z=1488.1425526766436 yaw=129.0 pitch=0.0 on_ground=True,0d4080ce009928af33401000000000000040167ae14800000040974091f9543091430100000000000001
+literal,127.0.0.1,85,750,4264.62,0x00,Keep-alive,5,keep_alive_id=-2012141734,008811275a
+literal,127.0.0.1,86,755,4266.91,0x0D,Position and look,42,x=537.582116569908 y=4.0 stance=5.620000004768372 z=1488.0084140079023 yaw=132.0 pitch=0.0 on_ground=True,0d4080cca82cbb71b7401000000000000040167ae148000000409740089dae8313430400000000000001
+literal,127.0.0.1,87,797,4322.41,0x0D,Position and look,42,x=537.4209962479439 y=4.0 stance=5.620000004768372 z=1487.865877829389 yaw=135.0 pitch=0.0 on_ground=True,0d4080cb5e3347e543401000000000000040167ae14800000040973f76a8ad7e3b430700000000000001
+literal,127.0.0.1,88,839,4377.74,0x0D,Position and look,42,x=537.2674488156031 y=4.0 stance=5.620000004768372 z=1487.7152257202583 yaw=138.0 pitch=0.0 on_ground=True,0d4080ca23bc3462f4401000000000000040167ae14800000040973edc64219712430a00000000000001
+literal,127.0.0.1,89,881,4429.59,0x0D,Position and look,42,x=537.1219365715951 y=4.0 stance=5.620000004768372 z=1487.5568109343935 yaw=141.0 pitch=0.0 on_ground=True,0d4080c8f9b9e19980401000000000000040167ae14800000040973e3a2ca5451a430d00000000000001
+literal,127.0.0.1,90,923,4483.48,0x0D,Position and look,42,x=537.0424868771386 y=4.0 stance=5.620000004768372 z=1487.4703164512648 yaw=144.0 pitch=0.0 on_ground=True,0d4080c857035c1e8e401000000000000040167ae14800000040973de19aa2c3d0431000000000000001
+literal,127.0.0.1,91,965,4538.73,0x0D,Position and look,42,x=536.9991073389266 y=4.0 stance=5.620000004768372 z=1487.423090457991 yaw=147.0 pitch=0.0 on_ground=True,0d4080c7fe2bfd0f11401000000000000040167ae14800000040973db13ea00149431300000000000001
+literal,127.0.0.1,92,1007,4591.37,0x0D,Position and look,42,x=536.9754221083118 y=4.0 stance=5.620000004768372 z=1487.3973050626685 yaw=150.0 pitch=0.0 on_ground=True,0d4080c7cdaa1b37f5401000000000000040167ae14800000040973d96d7236ac9431600000000000001
+literal,127.0.0.1,93,1049,4643.9,0x0D,Position and look,42,x=536.962489970894 y=4.0 stance=5.620000004768372 z=1487.383226235187 yaw=153.0 pitch=0.0 on_ground=True,0d4080c7b32df11dbe401000000000000040167ae14800000040973d886c754c64431900000000000001
+literal,127.0.0.1,94,1091,4699.26,0x0D,Position and look,42,x=536.9554290230437 y=4.0 stance=5.620000004768372 z=1487.3755391944894 yaw=156.0 pitch=0.0 on_ground=True,0d4080c7a4b7f8bcfa401000000000000040167ae14800000040973d808d58bacb431c00000000000001
+literal,127.0.0.1,95,1133,4752.16,0x0B,Position,34,x=536.9515737450697 y=4.0 stance=5.620000004768372 z=1487.371342069781 on_ground=True,0b4080c79cd2b21674401000000000000040167ae14800000040973d7c4118755a01
+literal,127.0.0.1,96,1167,4808.0,0x0B,Position,34,x=536.9494687630514 y=4.0 stance=5.620000004768372 z=1487.369050439424 on_ground=True,0b4080c79883142f09401000000000000040167ae14800000040973d79e85bbf9a01
+literal,127.0.0.1,97,1201,4863.73,0x0B,Position,34,x=536.948319442736 y=4.0 stance=5.620000004768372 z=1487.3677992091036 on_ground=True,0b4080c796288105b2401000000000000040167ae14800000040973d78a05b1a6101
+literal,127.0.0.1,98,1235,4917.33,0x0B,Position,34,x=536.9476919137708 y=4.0 stance=5.620000004768372 z=1487.3671160372694 on_ground=True,0b4080c794df7f82a2401000000000000040167ae14800000040973d77ed4437a301
+literal,127.0.0.1,99,1269,4967.66,0x0B,Position,34,x=536.947349282916 y=4.0 stance=5.620000004768372 z=1487.3667430254045 on_ground=True,0b4080c7942bdc601b401000000000000040167ae14800000040973d778b7bd09801
+literal,127.0.0.1,100,1303,5022.85,0x0B,Position,34,x=536.9471622064475 y=4.0 stance=5.620000004768372 z=1487.3665393609026 on_ground=True,0b4080c793c9c76598401000000000000040167ae14800000040973d7756181f1801
+literal,127.0.0.1,101,1337,5076.85,0x0B,Position,34,x=536.9470600626838 y=4.0 stance=5.620000004768372 z=1487.3664281600718 on_ground=True,0b4080c7939439e499401000000000000040167ae14800000040973d7738f18f5e01
+literal,127.0.0.1,102,1371,5132.29,0x0B,Position,34,x=536.9470042921824 y=4.0 stance=5.620000004768372 z=1487.366367444411 on_ground=True,0b4080c79376fc80c3401000000000000040167ae14800000040973d772907004201
+literal,127.0.0.1,103,1405,5186.01,0x0B,Position,34,x=536.9469738414851 y=4.0 stance=5.620000004768372 z=1487.3663342936563 on_ground=True,0b4080c79367057ac5401000000000000040167ae14800000040973d7720564aa101
+literal,127.0.0.1,104,1439,5238.1,0x0B,Position,34,x=536.9469572154024 y=4.0 stance=5.620000004768372 z=1487.3663161933423 on_ground=True,0b4080c7935e4df6eb401000000000000040167ae14800000040973d771b97999a01
+literal,127.0.0.1,105,1473,5290.77,0x00,Keep-alive,5,keep_alive_id=30672492,0001d4066c
+literal,127.0.0.1,106,1478,5293.36,0x0B,Position,34,x=536.9469481375603 y=4.0 stance=5.620000004768372 z=1487.3663063105696 on_ground=True,0b4080c793598b8ea3401000000000000040167ae14800000040973d77190060dc01
+literal,127.0.0.1,107,1512,5348.7,0x0B,Position,34,x=536.9469431810579 y=4.0 stance=5.620000004768372 z=1487.366300914575 on_ground=True,0b4080c79356f24e83401000000000000040167ae14800000040973d771796426101
+literal,127.0.0.1,108,1546,5402.34,0x0B,Position,34,x=536.9469404748073 y=4.0 stance=5.620000004768372 z=1487.3662979683618 on_ground=True,0b4080c79355871473401000000000000040167ae14800000040973d7716d08ad201
+literal,127.0.0.1,109,1580,5452.8,0x0B,Position,34,x=536.9469389971943 y=4.0 stance=5.620000004768372 z=1487.3662963597292 on_ground=True,0b4080c79354c0c20d401000000000000040167ae14800000040973d77166496b901
+literal,127.0.0.1,110,1614,5506.18,0x0B,Position,34,x=536.9469381904174 y=4.0 stance=5.620000004768372 z=1487.3662954814156 on_ground=True,0b4080c79354547969401000000000000040167ae14800000040973d771629a56901
+literal,127.0.0.1,111,1648,5561.18,0x0B,Position,34,x=536.9469377499172 y=4.0 stance=5.620000004768372 z=1487.3662950018563 on_ground=True,0b4080c793541959f0401000000000000040167ae14800000040973d77160976a501
+literal,127.0.0.1,112,1682,5616.31,0x0B,Position,34,x=536.946937509404 y=4.0 stance=5.620000004768372 z=1487.3662947400169 on_ground=True,0b4080c79353f911f8401000000000000040167ae14800000040973d7715f7e44701
+literal,127.0.0.1,113,1716,5668.73,0x0B,Position,34,x=536.9469373780838 y=4.0 stance=5.620000004768372 z=1487.3662945970525 on_ground=True,0b4080c79353e771d7401000000000000040167ae14800000040973d7715ee4c2b01
+literal,127.0.0.1,114,1750,5719.18,0x0B,Position,34,x=536.946937306383 y=4.0 stance=5.620000004768372 z=1487.366294518994 on_ground=True,0b4080c79353ddd238401000000000000040167ae14800000040973d7715e90f2201
+literal,127.0.0.1,115,1784,5774.36,0x0B,Position,34,x=536.9469372672344 y=4.0 stance=5.620000004768372 z=1487.366294476374 on_ground=True,0b4080c79353d89115401000000000000040167ae14800000040973d7715e632ed01
+literal,127.0.0.1,116,1818,5827.96,0x0B,Position,34,x=536.9469372458592 y=4.0 stance=5.620000004768372 z=1487.3662944531034 on_ground=True,0b4080c79353d5b2a3401000000000000040167ae14800000040973d7715e4a32401
+literal,127.0.0.1,117,1852,5880.66,0x0B,Position,34,x=536.9469372341883 y=4.0 stance=5.620000004768372 z=1487.3662944403977 on_ground=True,0b4080c79353d421a1401000000000000040167ae14800000040973d7715e3c8dc01
+literal,127.0.0.1,118,1886,5933.69,0x0B,Position,34,x=536.9469372278161 y=4.0 stance=5.620000004768372 z=1487.3662944334603 on_ground=True,0b4080c79353d346ae401000000000000040167ae14800000040973d7715e351ad01
+literal,127.0.0.1,119,1920,5984.92,0x0B,Position,34,x=536.9469372243368 y=4.0 stance=5.620000004768372 z=1487.3662944296725 on_ground=True,0b4080c79353d2cf22401000000000000040167ae14800000040973d7715e3109a01
+literal,127.0.0.1,120,1954,6040.13,0x0B,Position,34,x=536.9469372224371 y=4.0 stance=5.620000004768372 z=1487.3662944276043 on_ground=True,0b4080c79353d28ddc401000000000000040167ae14800000040973d7715e2ed1201
+literal,127.0.0.1,121,1988,6095.24,0x0B,Position,34,x=536.9469372213998 y=4.0 stance=5.620000004768372 z=1487.3662944264752 on_ground=True,0b4080c79353d26a38401000000000000040167ae14800000040973d7715e2d9ac01
+literal,127.0.0.1,122,2022,6148.66,0x0B,Position,34,x=536.9469372208335 y=4.0 stance=5.620000004768372 z=1487.3662944258585 on_ground=True,0b4080c79353d256c3401000000000000040167ae14800000040973d7715e2cf1401
+literal,127.0.0.1,123,2056,6199.95,0x0B,Position,34,x=536.9469372205243 y=4.0 stance=5.620000004768372 z=1487.3662944255218 on_ground=True,0b4080c79353d24c23401000000000000040167ae14800000040973d7715e2c94b01
+literal,127.0.0.1,124,2090,6250.53,0x0B,Position,34,x=536.9469372203555 y=4.0 stance=5.620000004768372 z=1487.366294425338 on_ground=True,0b4080c79353d24656401000000000000040167ae14800000040973d7715e2c62301
+literal,127.0.0.1,125,2124,6302.09,0x0B,Position,34,x=536.9469372202633 y=4.0 stance=5.620000004768372 z=1487.3662944252378 on_ground=True,0b4080c79353d2432b401000000000000040167ae14800000040973d7715e2c46a01
+literal,127.0.0.1,126,2158,6352.21,0x00,Keep-alive,5,keep_alive_id=1714498024,00663129e8
+literal,127.0.0.1,127,2163,6354.47,0x0B,Position,34,x=536.9469372202129 y=4.0 stance=5.620000004768372 z=1487.366294425183 on_ground=True,0b4080c79353d24170401000000000000040167ae14800000040973d7715e2c37901
+literal,127.0.0.1,128,2197,6406.59,0x0B,Position,34,x=536.9469372201854 y=4.0 stance=5.620000004768372 z=1487.366294425153 on_ground=True,0b4080c79353d2407e401000000000000040167ae14800000040973d7715e2c2f501
+literal,127.0.0.1,129,2231,6460.25,0x0B,Position,34,x=536.9469372201704 y=4.0 stance=5.620000004768372 z=1487.3662944251366 on_ground=True,0b4080c79353d23ffa401000000000000040167ae14800000040973d7715e2c2ad01
+literal,127.0.0.1,130,2265,6511.09,0x0B,Position,34,x=536.9469372201622 y=4.0 stance=5.620000004768372 z=1487.3662944251278 on_ground=True,0b4080c79353d23fb2401000000000000040167ae14800000040973d7715e2c28601
+literal,127.0.0.1,131,2299,6564.44,0x0B,Position,34,x=536.9469372201578 y=4.0 stance=5.620000004768372 z=1487.366294425123 on_ground=True,0b4080c79353d23f8b401000000000000040167ae14800000040973d7715e2c27101
+literal,127.0.0.1,132,2333,6617.32,0x0B,Position,34,x=536.9469372201554 y=4.0 stance=5.620000004768372 z=1487.3662944251203 on_ground=True,0b4080c79353d23f76401000000000000040167ae14800000040973d7715e2c26501
+literal,127.0.0.1,133,2367,6669.33,0x0B,Position,34,x=536.946937220154 y=4.0 stance=5.620000004768372 z=1487.366294425119 on_ground=True,0b4080c79353d23f6a401000000000000040167ae14800000040973d7715e2c25f01
+literal,127.0.0.1,134,2401,6721.97,0x0B,Position,34,x=536.9469372201534 y=4.0 stance=5.620000004768372 z=1487.3662944251182 on_ground=True,0b4080c79353d23f64401000000000000040167ae14800000040973d7715e2c25c01
+literal,127.0.0.1,135,2435,6777.22,0x0B,Position,34,x=536.946937220153 y=4.0 stance=5.620000004768372 z=1487.3662944251178 on_ground=True,0b4080c79353d23f61401000000000000040167ae14800000040973d7715e2c25a01
+literal,127.0.0.1,136,2469,6829.26,0x0B,Position,34,x=536.9469372201528 y=4.0 stance=5.620000004768372 z=1487.3662944251175 on_ground=True,0b4080c79353d23f5f401000000000000040167ae14800000040973d7715e2c25901
+literal,127.0.0.1,137,2503,6879.07,0x0B,Position,34,x=536.9469372201527 y=4.0 stance=5.620000004768372 z=1487.3662944251173 on_ground=True,0b4080c79353d23f5e401000000000000040167ae14800000040973d7715e2c25801
+literal,127.0.0.1,138,2537,6934.23,0x0B,Position,34,x=536.9469372201526 y=4.0 stance=5.620000004768372 z=1487.3662944251173 on_ground=True,0b4080c79353d23f5d401000000000000040167ae14800000040973d7715e2c25801
+literal,127.0.0.1,139,2571,6989.49,0x0A,Player ground state,2,on_ground=True,0a01
+literal,127.0.0.1,140,2573,7043.93,0x0A,Player ground state,2,on_ground=True,0a01
+literal,127.0.0.1,141,2575,7096.06,0x0A,Player ground state,2,on_ground=True,0a01
+literal,127.0.0.1,142,2577,7151.05,0x0A,Player ground state,2,on_ground=True,0a01
+literal,127.0.0.1,143,2579,7202.29,0x0A,Player ground state,2,on_ground=True,0a01
+literal,127.0.0.1,144,2581,7257.71,0x0A,Player ground state,2,on_ground=True,0a01
+literal,127.0.0.1,145,2583,7311.65,0x0A,Player ground state,2,on_ground=True,0a01
+literal,127.0.0.1,146,2585,7366.68,0x0A,Player ground state,2,on_ground=True,0a01
+literal,127.0.0.1,147,2587,7414.82,0x00,Keep-alive,5,keep_alive_id=-1944391092,008c1af24c
+literal,127.0.0.1,148,2592,7417.3,0x0A,Player ground state,2,on_ground=True,0a01
+literal,127.0.0.1,149,2594,7472.27,0x0A,Player ground state,2,on_ground=True,0a01
+literal,127.0.0.1,150,2596,7525.78,0x0A,Player ground state,2,on_ground=True,0a01
+literal,127.0.0.1,151,2598,7580.9,0x0A,Player ground state,2,on_ground=True,0a01
+literal,127.0.0.1,152,2600,7635.05,0x0A,Player ground state,2,on_ground=True,0a01
+literal,127.0.0.1,153,2602,7688.49,0x0A,Player ground state,2,on_ground=True,0a01
+literal,127.0.0.1,154,2604,7743.63,0x0A,Player ground state,2,on_ground=True,0a01
+literal,127.0.0.1,155,2606,7796.05,0x0A,Player ground state,2,on_ground=True,0a01
+literal,127.0.0.1,156,2608,7851.51,0x0A,Player ground state,2,on_ground=True,0a01
+literal,127.0.0.1,157,2610,7905.34,0x0A,Player ground state,2,on_ground=True,0a01
+literal,127.0.0.1,158,2612,7961.18,0x0A,Player ground state,2,on_ground=True,0a01
+literal,127.0.0.1,159,2614,8014.55,0x0A,Player ground state,2,on_ground=True,0a01
+literal,127.0.0.1,160,2616,8069.95,0x0A,Player ground state,2,on_ground=True,0a01
+literal,127.0.0.1,161,2618,8125.32,0x0A,Player ground state,2,on_ground=True,0a01
+literal,127.0.0.1,162,2620,8178.21,0x0A,Player ground state,2,on_ground=True,0a01
+literal,127.0.0.1,163,2622,8230.62,0x0A,Player ground state,2,on_ground=True,0a01
+literal,127.0.0.1,164,2624,8285.38,0x0A,Player ground state,2,on_ground=True,0a01
+literal,127.0.0.1,165,2626,8337.21,0x0A,Player ground state,2,on_ground=True,0a01
+literal,127.0.0.1,166,2628,8387.53,0x0A,Player ground state,2,on_ground=True,0a01
+literal,127.0.0.1,167,2630,8436.49,0x00,Keep-alive,5,keep_alive_id=1665125020,00633fca9c
+literal,127.0.0.1,168,2635,8438.64,0x0A,Player ground state,2,on_ground=True,0a01
+literal,127.0.0.1,169,2637,8492.43,0x0A,Player ground state,2,on_ground=True,0a01
+literal,127.0.0.1,170,2639,8544.9,0x0A,Player ground state,2,on_ground=True,0a01
+literal,127.0.0.1,171,2641,8599.78,0x0A,Player ground state,2,on_ground=True,0a01
+literal,127.0.0.1,172,2643,8654.85,0x0A,Player ground state,2,on_ground=True,0a01
+literal,127.0.0.1,173,2645,8706.88,0x0A,Player ground state,2,on_ground=True,0a01
+literal,127.0.0.1,174,2647,8759.84,0x0A,Player ground state,2,on_ground=True,0a01
+literal,127.0.0.1,175,2649,8810.75,0x0A,Player ground state,2,on_ground=True,0a01
+literal,127.0.0.1,176,2651,8863.08,0x0A,Player ground state,2,on_ground=True,0a01
+literal,127.0.0.1,177,2653,8917.99,0x0A,Player ground state,2,on_ground=True,0a01
+literal,127.0.0.1,178,2655,8973.24,0x0A,Player ground state,2,on_ground=True,0a01
+literal,127.0.0.1,179,2657,9025.29,0x0A,Player ground state,2,on_ground=True,0a01
+literal,127.0.0.1,180,2659,9080.1,0x0A,Player ground state,2,on_ground=True,0a01
+literal,127.0.0.1,181,2661,9136.65,0x0A,Player ground state,2,on_ground=True,0a01
+literal,127.0.0.1,182,2663,9222.4,0x0A,Player ground state,2,on_ground=True,0a01
+literal,127.0.0.1,183,2665,9244.32,0x0A,Player ground state,2,on_ground=True,0a01
+literal,127.0.0.1,184,2667,9294.29,0x0A,Player ground state,2,on_ground=True,0a01
+literal,127.0.0.1,185,2669,9349.34,0x0A,Player ground state,2,on_ground=True,0a01
+literal,127.0.0.1,186,2671,9399.55,0x0A,Player ground state,2,on_ground=True,0a01
+literal,127.0.0.1,187,2673,9452.43,0x0A,Player ground state,2,on_ground=True,0a01
+literal,127.0.0.1,188,2675,9502.62,0x00,Keep-alive,5,keep_alive_id=-631667613,00da598463
+literal,127.0.0.1,189,2680,9505.06,0x0A,Player ground state,2,on_ground=True,0a01
+literal,127.0.0.1,190,2682,9557.21,0x0A,Player ground state,2,on_ground=True,0a01
+literal,127.0.0.1,191,2684,9612.18,0x0A,Player ground state,2,on_ground=True,0a01
+literal,127.0.0.1,192,2686,9667.59,0x0A,Player ground state,2,on_ground=True,0a01
+literal,127.0.0.1,193,2688,9722.93,0x0A,Player ground state,2,on_ground=True,0a01
+literal,127.0.0.1,194,2690,9773.74,0x0A,Player ground state,2,on_ground=True,0a01
+literal,127.0.0.1,195,2692,9829.51,0x0A,Player ground state,2,on_ground=True,0a01
+literal,127.0.0.1,196,2694,9884.73,0x0A,Player ground state,2,on_ground=True,0a01
+literal,127.0.0.1,197,2696,9938.69,0x0A,Player ground state,2,on_ground=True,0a01
+literal,127.0.0.1,198,2698,9993.37,0x0A,Player ground state,2,on_ground=True,0a01
+literal,127.0.0.1,199,2700,10048.79,0x0A,Player ground state,2,on_ground=True,0a01
+literal,127.0.0.1,200,2702,10103.72,0x0A,Player ground state,2,on_ground=True,0a01
+literal,127.0.0.1,201,2704,10156.63,0x0A,Player ground state,2,on_ground=True,0a01
+literal,127.0.0.1,202,2706,10211.53,0x0A,Player ground state,2,on_ground=True,0a01
+literal,127.0.0.1,203,2708,10262.51,0x0A,Player ground state,2,on_ground=True,0a01
+literal,127.0.0.1,204,2710,10313.15,0x0A,Player ground state,2,on_ground=True,0a01
+literal,127.0.0.1,205,2712,10368.89,0x0A,Player ground state,2,on_ground=True,0a01
+literal,127.0.0.1,206,2714,10422.02,0x0A,Player ground state,2,on_ground=True,0a01
+literal,127.0.0.1,207,2716,10477.41,0x0A,Player ground state,2,on_ground=True,0a01
+literal,127.0.0.1,208,2718,10528.44,0x00,Keep-alive,5,keep_alive_id=1894425529,0070eaa3b9
+literal,127.0.0.1,209,2723,10530.49,0x0A,Player ground state,2,on_ground=True,0a01
+literal,127.0.0.1,210,2725,10581.88,0x0A,Player ground state,2,on_ground=True,0a01
+literal,127.0.0.1,211,2727,10635.96,0x0A,Player ground state,2,on_ground=True,0a01
+literal,127.0.0.1,212,2729,10687.44,0x0A,Player ground state,2,on_ground=True,0a01
+literal,127.0.0.1,213,2731,10742.84,0x0A,Player ground state,2,on_ground=True,0a01
+literal,127.0.0.1,214,2733,10794.98,0x0A,Player ground state,2,on_ground=True,0a01
+literal,127.0.0.1,215,2735,10850.27,0x0A,Player ground state,2,on_ground=True,0a01
+literal,127.0.0.1,216,2737,10899.49,0xFF,Disconnect,19,message='Quitting',ff0008005100750069007400740069006e0067
+amber-status,amber.mc.example.test,1,0,0.04,0xFE,Server-list ping,1,,fe
+cedar-status,cedar.mc.example.test,1,0,0.04,0xFE,Server-list ping,1,,fe
+willow-status,willow.example.invalid,1,0,0.04,0xFE,Server-list ping,1,,fe
+literal-status,127.0.0.1,1,0,0.04,0xFE,Server-list ping,1,,fe

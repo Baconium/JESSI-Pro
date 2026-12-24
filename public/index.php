@@ -31,7 +31,9 @@ try {
     if (!is_string($path) || !str_starts_with($path, $base . '/')) fail(404, 'Not found');
     $path = substr($path, strlen($base));
     require __DIR__ . '/../src/tunnels.php';
-    $routes = ['/api/name' => 'POST', '/api/route' => 'POST', '/api/tunnel' => 'POST', '/api/relay' => 'POST', '/api/login' => 'POST', '/api/logout-all-with-password' => 'POST', '/api/me' => 'GET', '/api/logout' => 'POST', '/api/logout-all' => 'POST'];
+    require __DIR__ . '/../src/backups.php';
+    $routes = ['/api/name' => 'POST', '/api/route' => 'POST', '/api/tunnel' => 'POST', '/api/relay' => 'POST', '/api/login' => 'POST', '/api/logout-all-with-password' => 'POST', '/api/me' => 'GET', '/api/logout' => 'POST', '/api/logout-all' => 'POST',
+        '/api/backup-list' => 'GET', '/api/backup-upload' => 'PUT', '/api/backup-download' => 'GET'];
     if (!isset($routes[$path])) fail(404, 'Not found');
     if ($method !== $routes[$path]) fail(405, 'Method not allowed');
     if ($path === '/api/route' && (!getenv('JESSI_ROUTER_IP') || ($_SERVER['REMOTE_ADDR'] ?? '') !== getenv('JESSI_ROUTER_IP'))) {
@@ -96,6 +98,11 @@ try {
         respond(200, accountInfo($db, $account));
     }
     [$account, $digest] = authenticated($db);
+    if (str_starts_with($path, '/api/backup-')) {
+        $backupDirectory = getenv('JESSI_BACKUP_DIRECTORY') ?: __DIR__ . '/backups';
+        if ($backupDirectory[0] !== '/') throw new RuntimeException('Backup directory must be an absolute path.');
+        handleBackup($path, (int)$account['id'], $backupDirectory);
+    }
     $db->beginTransaction();
     $q = $db->prepare('SELECT id FROM accounts WHERE id = ? FOR UPDATE');
     $q->execute([$account['id']]);

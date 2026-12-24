@@ -18,7 +18,7 @@ function database(): PDO {
     if ($tlsHost !== false && ($tlsCa === false || $tlsCa === '' || !preg_match('/^[A-Za-z0-9.-]+$/D', $tlsHost))) throw new RuntimeException('Invalid TLS hostname.');
     $options = [PDO::ATTR_ERRMODE => PDO::ERRMODE_EXCEPTION, PDO::ATTR_EMULATE_PREPARES => false];
     if ($tlsCa !== false) {
-        if ($tlsCa === '' || $tlsCa[0] !== '/' || !is_file($tlsCa) || isset($c['socket'])) throw new RuntimeException('Invalid TLS Certificate Authority.');
+        if ($tlsCa === '' || $tlsCa[0] !== '/' || !is_file($tlsCa) || isset($c['socket'])) throw new RuntimeException('Invalid TLS CA.');
         $options[PDO::MYSQL_ATTR_SSL_CA] = $tlsCa;
         $options[PDO::MYSQL_ATTR_SSL_VERIFY_SERVER_CERT] = true;
     }
@@ -29,7 +29,7 @@ function database(): PDO {
     $db = new PDO('mysql:' . $endpoint . ';dbname=' . $c['database'] . ';charset=utf8mb4', $c['user'], $c['password'], $options);
     if ($tlsCa !== false) {
         $cipher = $db->query("SHOW STATUS LIKE 'Ssl_cipher'")->fetch(PDO::FETCH_NUM);
-        if (empty($cipher[1])) throw new RuntimeException('Database TLS could not be negotiated.');
+        if (empty($cipher[1])) throw new RuntimeException('Database TLS failed to negotiate.');
     }
     $db->exec('SET SESSION TRANSACTION ISOLATION LEVEL READ COMMITTED');
     return $db;
