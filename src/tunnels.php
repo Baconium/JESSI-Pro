@@ -110,7 +110,7 @@ function startTunnel(PDO $db, int $account, string $digest): never {
     $base = 30000 + 6 * ((int)$slot['id'] - 1);
     if ((int)$slot['id'] > $limit) {
         $db->rollBack();
-        fail(503, 'Relay port pool full');
+        fail(504, 'Relay port pool full');
     }
     $ticket = bin2hex(random_bytes(32));
     $q = $db->prepare('UPDATE tunnels SET token_hash = ?, ticket_hash = ?, expires_at = UTC_TIMESTAMP(6) + INTERVAL 2 MINUTE WHERE id = ?');
