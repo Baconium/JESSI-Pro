@@ -1,0 +1,1 @@
+this isn't related to JESSI Pro technically, but this is the source code for the analytics collection backend running on my webserver. thought it would be a good idea to make this public for transparency, especially since this yk, collects your data n shit
